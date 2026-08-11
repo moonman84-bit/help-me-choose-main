@@ -1,0 +1,160 @@
+{
+    "welcomeTitle": "Need help finding the right foldable?",
+    "welcomeText": "Answer a few questions to find your new foldable",
+    "startButtonText": "Find my foldable ",
+    "question1Title": "Hogyan használod főként a telefont nap mint nap?",
+    "question1Choices": [
+        {
+            "option": "Munka, játék és feladatok elvégzése",
+            "id": "dailyuse",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Videók streamelése, közösségi média böngészése és új tartalmak felfedezése",
+            "id": "leisure",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Szelfik készítése és tartalomkészítés",
+            "id": "photography",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question2Title": "Mi a legfontosabb a telefonod dizájnjában?",
+    "question2Choices": [
+        {
+            "option": "Maximális képernyőterület a maximális produktivitáshoz",
+            "id": "bigscreen",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Tartalomnézésre és böngészésre tervezett képernyő",
+            "id": "browsing",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Egy kompakt telefon, ami könnyen elfér a zsebemben",
+            "id": "compact",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question3Title": "Milyen kameraélmény számít a legjobban számodra?",
+    "question3Choices": [
+        {
+            "option": "Egy nagy teljesítményű kamera, amely bármilyen helyzetben profi minőségű fotókat készít",
+            "id": "prograde",
+            "value": "2",
+             "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "Megbízható kamera, amely megörökíti a mindennapi pillanatokat és emlékeket",
+            "id": "selfies",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "Rugalmas, szórakoztató kamera szelfikhez, közösségi médiához és videózáshoz",
+            "id": "video",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question4Title": "Mennyire fontos számodra az akkumulátor üzemideje?",
+    "question4Choices": [
+        {
+            "option": "Olyan telefonra van szükségem, ami kibírja az egész napos igénybevételt",
+            "id": "heavy",
+            "value": "2",
+            "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "Rendszeresen használom a telefonomat, de nem hajtom túl",
+            "id": "travelling",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "Jobban szeretem a kisebb telefonokat, és szükség esetén tudom tölteni",
+            "id": "regular",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question5Title": "Melyik jellemez téged legjobban?",
+    "question5Choices": [
+        {
+            "option": "Gyakorlatias ember vagyok – a telefonom a munka, a produktivitás és a multitasking eszköze",
+            "id": "practical",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Kíváncsi ember vagyok – a telefonom segít abban, hogy kapcsolatban maradjak a kultúrával és a trendekkel",
+            "id": "curious",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Élénk személyiség vagyok – azt akarom, hogy a telefonom tükrözze a stílusomat és a személyiségemet",
+            "id": "vibrant",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question6Title": "What best describes your storage needs?",
+    "question6Choices": [
+        {
+            "option": "I store lots of apps, downloads and files on my phone",
+            "id": "download",
+            "value": "2",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "My camera roll is full of photos and videos",
+            "id": "photos",
+            "value": "4",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I use a mix of local and cloud storage",
+            "id": "cloud",
+            "value": "6",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I don't tend to need a lot of storage on my phone",
+            "id": "noneed",
+            "value": "8",
+            "category": "",
+            "points": ""
+        }
+    ],
+    "resultsbuttontext": "See my result",
+    "loadingTitle": "A válaszaid alapján úgy gondoljuk, imádni fogod a következőt: ",
+   "bestmatch": "Your best match",
+    "nextquestiontext": "Next question"
+}

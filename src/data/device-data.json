@@ -1,0 +1,211 @@
+{
+  "Galaxy Z Fold8": {
+    "price": [
+      {
+        "pricetext": "From £47.20/mo. or £1,699.00"
+      }
+    ],
+    "why": [
+      {
+        "titletext": "Why we think you'll love this phone",
+        "introtext": "Your perfect companion for a life full of culture, trends and discovery, built to keep the inspiration flowing wherever you go.",
+        "reasons": [
+          {
+            "reasonone": "A screen made for content: vivid and optimised for scrolling, watching and discovering",
+            "reasontwo": "Power meets pocketability: a great balance of performance and a design that goes everywhere you do",
+            "reasonthree": "Our lightest foldable yet: durable and reliable, fold after fold"
+          }
+        ]
+      }
+    ],
+    "keyfeatures": [
+      {
+        "title" : "Key Features",
+        "design": "Design: unique, new foldable shape with 7.6-inch main screen",
+        "battery": "Battery: Up to 26 hours of video playback",
+        "processor": "",
+        "durability": "Durability: Armor Aluminum frame provides enhanced protection",
+        "camera": "Camera: 50 MP Ultra Wide camera for high quality shots"
+      }
+    ],
+   "colors": [
+      {
+        "hex": "#3c5b8a",
+        "name": "Blue Shadow",
+        "sku": "SM-F766BDBGEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_1_MainImage.jpg",
+        "image1": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_2_Dimensions.jpg",
+        "image2": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_3_Colours.jpg",
+        "image3": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_4_FrontandBack.jpg",
+        "image4": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_5_ClosedFront.jpg",
+        "image5": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_6_ClosedBack.jpg",
+        "image6": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_7_Camera.jpg",
+        "image7": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_8_AllStates.jpg",
+        "image8": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_9_AllStatesOverlap.jpg"
+      }
+    ],
+    "storage": [
+      {
+        "optionLocalName": "256 GB",
+        "optionValue": "256"
+      },
+      {
+        "optionLocalName": "512 GB",
+        "optionValue": "512"
+      }
+    ],
+    "productLink": [
+      {
+        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-fold8/buy/",
+        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-fold8/"
+      }
+    ],
+     "productLinkText": [
+      {
+        "buynowText": "Buy Now",
+        "learnLink": "Learn More"
+      }
+    ]
+  },
+  "Galaxy Z Flip8": {
+     "price": [
+      {
+        "pricetext": "From £31.92/mo. or 1,149.00"
+      }
+    ],
+    "why": [
+      {
+        "titletext": "Why we think you'll love this phone",
+        "introtext": "Designed for those who want a phone that matches their vibe. Stylish, expressive and ready to go wherever life takes you.",
+        "reasons": [
+          {
+            "reasonone": "Compact and pocket-friendly: small enough to go everywhere, without compromising on style",
+            "reasontwo": "A flip screen made for selfies: capture yourself at your best, whenever the moment calls for it",
+            "reasonthree": "Make it your own: a range of colours and accessories to match your personality"
+
+          }
+        ]
+      }
+    ],
+    "keyfeatures": [
+      {
+        "title" : "Key Features",
+        "design": "Design: our lightest and thinnest Flip ever at 180 grams and 6.1 millimeters",
+        "battery": "Battery: up to 31 hours video playback ",
+        "processor": "Processor: Powerful Exynos 2600 processor ",
+        "durability": "Durability: Armor Aluminum frame provides enhanced protection",
+        "camera": ""
+      }
+    ],
+     "colors": [
+      {
+        "hex": "#212721",
+        "name": "Black",
+        "sku": "SM-F761BZKGEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_1_MainImage.jpg",
+        "image1": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_2_Dimensions.jpg",
+        "image2": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_3_Colours.jpg",
+        "image3": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_4_Open.jpg",
+        "image4": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_5_OpenHalf.jpg",
+        "image5": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_6_OpenandClosed.jpg",
+        "image6": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_7_AllStates.jpg",
+        "image7": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_8_Camera.jpg",
+        "image8": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_9_AllStates2.jpg"
+      }
+    ],
+    "storage": [
+      {
+        "optionLocalName": "128 GB",
+        "optionValue": "128"
+      },
+      {
+        "optionLocalName": "256 GB",
+        "optionValue": "256"
+      }
+    ],
+    "productLink": [
+      {
+        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip8/buy/",
+        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip8/"
+      }
+    ],
+     "productLinkText": [
+      {
+        "buynowText": "Buy Now",
+        "learnLink": "Learn More"
+      }
+    ]
+  },
+  "Galaxy Z Fold8 Ultra": {
+       "price": [
+      {
+        "pricetext": "From £52.75/mo. or £1,899.00"
+      }
+    ],
+    "why": [
+      {
+       "titletext": "Why we think you'll love this phone",
+        "introtext": "Your ultimate productivity powerhouse, designed for those who demand the best and need a phone that keeps up with every part of their day.",
+        "reasons": [
+          {
+            "reasonone": "A expansive screen: multitask effortlessly with side-by-side windows",
+            "reasontwo": "Unmatched power and battery: the most powerful foldable with long-lasting battery life",
+            "reasonthree": "Pro-grade camera: superb photos in any situation"
+          }
+        ]
+      }
+    ],
+    "keyfeatures": [
+      {
+        "title" : "Key Features",
+        "design": "Design: Expansive 8-inch main screen for maximum productivity",
+        "battery": "Battery: Up to 27 hours of video playback",
+        "processor": "Performance: Powerful Snapdragon 8 Elite Gen 5 for Galaxy processor",
+        "durability": "",
+        "camera": "Camera: 200 MP wide camera and 8k video capability"
+      }
+    ],
+    "colors": [
+      {
+        "hex": "#3c5b8a",
+        "name": "Violet shadow",
+        "sku": "SM-F966BDBBEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_1_MainImage.jpg",
+        "image1": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_2_Dimensions.jpg",
+        "image2": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_3_Colours.jpg",
+        "image3": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_4_FrontandBack.jpg",
+        "image4": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_5_Closed.jpg",
+        "image5": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_6_Open.jpg",
+        "image6": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_7_Camera.jpg",
+        "image7": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_8_SideView.jpg",
+        "image8": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_9_AllStates.jpg"
+      }
+    ],
+    "storage": [
+      {
+        "optionLocalName": "256 GB",
+        "optionValue": "256"
+      },
+      {
+        "optionLocalName": "512 GB",
+        "optionValue": "512"
+      },
+      {
+        "optionLocalName": "1 TB",
+        "optionValue": "1024"
+      }
+    ],
+    "productLink": [
+      {
+        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-fold8-ultra/buy/",
+        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-fold8-ultra/"
+      }
+    ],
+     "productLinkText": [
+      {
+        "buynowText": "Buy Now",
+        "learnLink": "Learn More"
+      }
+    ]
+  }
+}

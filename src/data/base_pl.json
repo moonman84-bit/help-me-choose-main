@@ -1,0 +1,160 @@
+{
+    "welcomeTitle": "Potrzebujesz pomocy w znalezieniu odpowiedniego folda?",
+    "welcomeText": "Odpowiedz na kilka pytań, aby znaleźć swojego idealnego folda!",
+    "startButtonText": "Sprawdź",
+    "question1Title": "Do czego najczęściej używasz smartfona?",
+    "question1Choices": [
+        {
+            "option": "Do pracy, grania i wykonywania zadań",
+            "id": "dailyuse",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Do streamowania filmów, przeglądania mediów społecznościowych i odkrywania nowych treści",
+            "id": "leisure",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Do robienia selfie i tworzenia treści",
+            "id": "photography",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question2Title": "Co jest najważniejsze w designie Twojego smartfona?",
+    "question2Choices": [
+        {
+            "option": "Wielkość ekranu dla maksymalnej produktywności",
+            "id": "bigscreen",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Ekran stworzony do oglądania i przeglądania treści",
+            "id": "browsing",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Kompaktowy smartfon, który z łatwością zmieści się w kieszeni",
+            "id": "compact",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question3Title": "Jaki rodzaj aparatu jest dla Ciebie najważniejszy?",
+    "question3Choices": [
+        {
+            "option": "Wydajny aparat, który robi profesjonalne zdjęcia w każdej sytuacji",
+            "id": "prograde",
+            "value": "2",
+             "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "Niezawodny aparat, który uwiecznia codzienne chwile i wspomnienia",
+            "id": "selfies",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "Wszechstronny aparat do selfie, mediów społecznościowych i filmów",
+            "id": "video",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question4Title": "Jak ważna jest dla Ciebie żywotność baterii?",
+    "question4Choices": [
+        {
+            "option": "Potrzebuję smartfona, który wytrzyma intensywne użytkowanie przez cały dzień.",
+            "id": "heavy",
+            "value": "2",
+            "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "Używam smartfona regularnie, ale nie obciążam go nadmiernie.",
+            "id": "travelling",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "Wolę mniejszy smartfon, który można ładować w razie potrzeby.",
+            "id": "regular",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question5Title": "Które z tych określeń najlepiej Cię opisuje?",
+    "question5Choices": [
+        {
+            "option": "Jestem osobą praktyczną – mój smartfon to narzędzie do pracy, produktywności i wielozadaniowości.",
+            "id": "practical",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Jestem osobą ciekawą świata – mój smartfon pozwala mi być w kontakcie z kulturą i trendami.",
+            "id": "curious",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Jestem osobą pełną życia – chcę, aby mój smartfon odzwierciedlał mój styl i osobowość.",
+            "id": "vibrant",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question6Title": "What best describes your storage needs?",
+    "question6Choices": [
+        {
+            "option": "I store lots of apps, downloads and files on my phone",
+            "id": "download",
+            "value": "2",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "My camera roll is full of photos and videos",
+            "id": "photos",
+            "value": "4",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I use a mix of local and cloud storage",
+            "id": "cloud",
+            "value": "6",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I don't tend to need a lot of storage on my phone",
+            "id": "noneed",
+            "value": "8",
+            "category": "",
+            "points": ""
+        }
+    ],
+    "resultsbuttontext": "Zobacz mój wynik",
+    "loadingTitle": "Na podstawie Twoich odpowiedzi sądzimy, że pokochasz",
+    "bestmatch": "Twój perfect match",
+    "nextquestiontext": "Następne pytanie"
+}

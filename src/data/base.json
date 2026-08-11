@@ -1,0 +1,158 @@
+{
+    "welcomeTitle": "Need help finding the right foldable?",
+    "welcomeText": "Answer a few questions to find your new foldable",
+    "startButtonText": "Find my foldable ",
+    "question1Title": "How do you mainly use your phone each day?",
+    "question1Choices": [
+        {
+            "option": "Work, gaming and powering through tasks",
+            "id": "dailyuse",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Streaming videos, browsing social media and discovering new content",
+            "id": "leisure",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Taking selfies and creating content",
+            "id": "photography",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question2Title": "What matters most in your phone design?",
+    "question2Choices": [
+        {
+            "option": "Maximum screen space for maximum productivity",
+            "id": "bigscreen",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "A screen built for watching and browsing content",
+            "id": "browsing",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "A compact phone that slips easily into my pocket",
+            "id": "compact",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question3Title": "What kind of camera experience matters most to you?",
+    "question3Choices": [
+        {
+            "option": "I want the best possible pro-grade photos in any situation",
+            "id": "prograde",
+            "value": "2",
+             "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "I mostly take selfies and social media content",
+            "id": "selfies",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "I regularly create video content",
+            "id": "video",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question4Title": "How important is battery life to you?",
+    "question4Choices": [
+        {
+            "option": "I need a phone that can handle heavy use all day",
+            "id": "heavy",
+            "value": "2",
+            "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "I'm often travelling and away from a charger",
+            "id": "travelling",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "I use my phone regularly but don't push it too hard",
+            "id": "regular",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question5Title": "Which best describes you?",
+    "question5Choices": [
+        {
+            "option": "I'm a practical person - my phone is a tool for work, productivity and multitasking",
+            "id": "practical",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "I'm a curious person - my phone keeps me connected to culture and trends",
+            "id": "curious",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "I'm a vibrant person - I want my phone to reflect my style and personality",
+            "id": "vibrant",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question6Title": "What best describes your storage needs?",
+    "question6Choices": [
+        {
+            "option": "I store lots of apps, downloads and files on my phone",
+            "id": "download",
+            "value": "2",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "My camera roll is full of photos and videos",
+            "id": "photos",
+            "value": "4",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I use a mix of local and cloud storage",
+            "id": "cloud",
+            "value": "6",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I don't tend to need a lot of storage on my phone",
+            "id": "noneed",
+            "value": "8",
+            "category": "",
+            "points": ""
+        }
+    ],
+    "resultsbuttontext": "See my result",
+    "loadingTitle": "Based on your answers we think you'll love."
+}

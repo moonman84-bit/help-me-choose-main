@@ -1,0 +1,211 @@
+{
+  "Galaxy Z Fold8": {
+    "price": [
+      {
+        "pricetext": "From £1,049.00 or £23.55/mo."
+      }
+    ],
+    "why": [
+      {
+        "titletext": "Miért gondoljuk, hogy imádni fogod ezt a telefont?",
+        "introtext": "Tökéletes társ egy kultúrával, trendekkel és felfedezésekkel teli élethez, és gondoskodik róla, hogy bárhová is mész, jöjjön az inspiráció!",
+        "reasons": [
+          {
+            "reasonone": "Tartalomhoz készült képernyő: élénk és görgetésre, nézésre és felfedezésre optimalizált",
+            "reasontwo": "A teljesítmény találkozik a zsebre tehető mérettel: nagyszerű egyensúly a teljesítmény és a dizájn között, amely mindenhová veled tart",
+            "reasonthree": "Az eddigi legkönnyebb Z szériás modellünk: tartós és megbízható – minden egyes összehajtás után"
+          }
+        ]
+      }
+    ],
+    "keyfeatures": [
+      {
+        "title" : "Key Features",
+        "design": "Dizájn: egyedi, új, összehajtható forma 7,6 hüvelykes fő képernyővel",
+        "battery": "Akkumulátor: Legfeljebb 26 óra videólejátszás",
+        "processor": "",
+        "durability": "Tartósság: Az Armor Aluminum keret fokozott védelmet nyújt",
+        "camera": "Kamera: 50 MP-es ultraszéles látószögű kamera kiváló minőségű felvételekhez"
+      }
+    ],
+    "colors": [
+      {
+        "hex": "#3c5b8a",
+        "name": "Blue Shadow",
+        "sku": "SM-F766BDBGEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-blue-360x360.webp"
+          },
+      {
+        "hex": "#494a4d",
+        "name": "Jetblack",
+        "sku": "SM-F766BZKGEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-black-360x360.webp"
+      },
+      {
+        "hex": "#ee6779",
+        "name": "Coralred",
+        "sku": "SM-F766BZRGEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-coral-360x360.webp"
+      },
+      {
+        "hex": "#c8dddd",
+        "name": "Mint",
+        "sku": "SM-F766BLGGEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-mint-360x360.webp"
+      }
+    ],
+    "storage": [
+      {
+        "optionLocalName": "256 GB",
+        "optionValue": "256"
+      },
+      {
+        "optionLocalName": "512 GB",
+        "optionValue": "512"
+      }
+    ],
+    "productLink": [
+      {
+        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7/buy/",
+        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7/"
+      }
+    ]
+  },
+  "Galaxy Z Flip8": {
+     "price": [
+      {
+        "pricetext": "From £849.00 or £19.07/mo."
+      }
+    ],
+    "why": [
+      {
+        "titletext": "Miért gondoljuk, hogy imádni fogod ezt a telefont?",
+        "introtext": "Azoknak lett tervezve, akik olyan telefont szeretnének, amely illik a hangulatukhoz. Stílusos, kifejező és készen áll mindenre, bárhová is sodorjon az élet.",
+        "reasons": [
+          {
+            "reasonone": "Kompakt és zsebben is elfér: elég kicsi ahhoz, hogy bárhová magaddal vidd, a stílus feláldozása nélkül",
+            "reasontwo": "Szelfikhez készült flip képernyő: örökítsd meg magad a legjobb formádban, amikor csak a pillanat megkívánja!",
+            "reasonthree": "Alakítsd a stílusodra: színek és kiegészítők széles választéka, hogy illeszkedjen a személyiségedhez!"
+
+          }
+        ]
+      }
+    ],
+    "keyfeatures": [
+      {
+        "title" : "Key Features",
+        "design": "Dizájn: a valaha volt legkönnyebb és legvékonyabb Flip készülékünk, mindössze 180 grammos és 6,1 milliméter vékony",
+        "battery": "Akkumulátor: legfeljebb 31 óra videólejátszás ",
+        "processor": "Processzor: Erőteljes Exynos 2600 processzor ",
+        "durability": "Tartósság: Az Armor Aluminum keret fokozott védelmet nyújt",
+        "camera": ""
+      }
+    ],
+    "colors": [
+      {
+        "hex": "#212721",
+        "name": "Black",
+        "sku": "SM-F761BZKGEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flipr-black-360x360.webp"
+      },
+      {
+        "hex": "#f5f7f6",
+        "name": "White",
+        "sku": "SM-F761BZWGEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flipr-white-360x360.webp"
+      }
+    ],
+    "storage": [
+      {
+        "optionLocalName": "128 GB",
+        "optionValue": "128"
+      },
+      {
+        "optionLocalName": "256 GB",
+        "optionValue": "256"
+      }
+    ],
+    "productLink": [
+      {
+        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7-fe/buy/",
+        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7-fe/"
+      }
+    ]
+  },
+  "Galaxy Z Fold8 Ultra": {
+       "price": [
+      {
+        "pricetext": "From £1,799.00 or £40.40/mo."
+      }
+    ],
+    "why": [
+      {
+        "titletext": "Miért gondoljuk, hogy imádni fogod ezt a telefont?",
+        "introtext": "A produktivitás terén felülmúlhatatlan, nagy teljesítményű készülék azoknak készült, akik a legjobbat keresik, és egy olyan telefonra van szükségük, amely a napjuk minden percével lépést tart.",
+        "reasons": [
+          {
+            "reasonone": "Széles képernyő: könnyedén végezhetsz egyszerre több feladatot az egymás melletti ablakokkal",
+            "reasontwo": "Páratlan teljesítmény és akkumulátor: a legerősebb összecsukható készülék hosszú akkumulátor-üzemidővel",
+            "reasonthree": "Profi kamera: kiváló fotók bármilyen helyzetben"
+          }
+        ]
+      }
+    ],
+    "keyfeatures": [
+      {
+        "title" : "Key Features",
+        "design": "Dizájn: Nagy méretű, 8 hüvelykes főképernyő a maximális produktivitás érdekében",
+        "battery": "Akkumulátor: Legfeljebb 27 óra videólejátszás",
+        "processor": "Teljesítmény: Erőteljes Galaxyra optimalizált Snapdragon 8 Elite Gen 5 processzor",
+        "durability": "",
+        "camera": "Kamera: 200 MP-es széles látószögű kamera és 8K videófelvételi képesség"
+      }
+    ],
+    "colors": [
+      {
+        "hex": "#3c5b8a",
+        "name": "Violet shadow",
+        "sku": "SM-F966BDBBEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/fold-blue-360x360.webp"
+      },
+      {
+        "hex": "#494a4d",
+        "name": "Jetblack",
+        "sku": "SM-F966BZKBEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/fold-black-360x360.webp"
+      },
+      {
+        "hex": "#b0b7b9",
+        "name": "Silver Shadow",
+        "sku": "SM-F966BZSBEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/fold-silver-360x360.webp"
+      },
+      {
+        "hex": "#c8dddd",
+        "name": "Mint",
+        "sku": "SM-F966BLGBEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/fold-mint-360x360.webp"
+      }
+    ],
+    "storage": [
+      {
+        "optionLocalName": "256 GB",
+        "optionValue": "256"
+      },
+      {
+        "optionLocalName": "512 GB",
+        "optionValue": "512"
+      },
+      {
+        "optionLocalName": "1 TB",
+        "optionValue": "1024"
+      }
+    ],
+    "productLink": [
+      {
+        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-fold7/buy/",
+        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-fold7/"
+      }
+    ]
+  }
+}

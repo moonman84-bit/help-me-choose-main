@@ -1,0 +1,160 @@
+{
+    "welcomeTitle": "Need help finding the right foldable?",
+    "welcomeText": "Answer a few questions to find your new foldable",
+    "startButtonText": "Find my foldable ",
+    "question1Title": "Comment utilises-tu ton téléphone au quotidien ?",
+    "question1Choices": [
+        {
+            "option": "Travail, gaming et tâches à enchaîner",
+            "id": "dailyuse",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Streaming vidéo, réseaux sociaux et découverte de contenus",
+            "id": "leisure",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Selfies et création de contenu",
+            "id": "photography",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question2Title": "Qu’est-ce qui compte le plus dans le design de ton téléphone ?",
+    "question2Choices": [
+        {
+            "option": "Un maximum d’espace à l’écran pour une productivité maximale",
+            "id": "bigscreen",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Un écran conçu pour regarder et parcourir du contenu",
+            "id": "browsing",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Un téléphone compact qui se glisse facilement dans ma poche",
+            "id": "compact",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question3Title": "Quel type d’expérience photo compte le plus pour toi ?",
+    "question3Choices": [
+        {
+            "option": "Un appareil photo puissant qui capture des clichés de qualité pro en toute situation",
+            "id": "prograde",
+            "value": "2",
+             "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "Un appareil photo fiable pour immortaliser les moments et souvenirs du quotidien",
+            "id": "selfies",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "Un appareil photo polyvalent et ludique pour les selfies, les réseaux sociaux et la vidéo",
+            "id": "video",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question4Title": "Quelle importance accordes-tu à l’autonomie ? ",
+    "question4Choices": [
+        {
+            "option": "J’ai besoin d’un téléphone capable de tenir toute une journée d’utilisation intensive",
+            "id": "heavy",
+            "value": "2",
+            "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "J’utilise mon téléphone régulièrement, mais sans le pousser à fond",
+            "id": "travelling",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "Je préfère un téléphone plus compact et peux le recharger au besoin",
+            "id": "regular",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question5Title": "Qu’est-ce qui te décrit le mieux ?",
+    "question5Choices": [
+        {
+            "option": "Je suis quelqu’un de pratique : mon téléphone est un outil de travail, de productivité et de multitâche",
+            "id": "practical",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Je suis quelqu’un de curieux : mon téléphone me connecte à la culture et aux tendances",
+            "id": "curious",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Je suis quelqu’un de dynamique : je veux que mon téléphone reflète mon style et ma personnalité",
+            "id": "vibrant",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question6Title": "What best describes your storage needs?",
+    "question6Choices": [
+        {
+            "option": "I store lots of apps, downloads and files on my phone",
+            "id": "download",
+            "value": "2",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "My camera roll is full of photos and videos",
+            "id": "photos",
+            "value": "4",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I use a mix of local and cloud storage",
+            "id": "cloud",
+            "value": "6",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I don't tend to need a lot of storage on my phone",
+            "id": "noneed",
+            "value": "8",
+            "category": "",
+            "points": ""
+        }
+    ],
+    "resultsbuttontext": "See my result",
+    "loadingTitle": "D’après tes réponses, nous pensons que tu vas adorer",
+    "bestmatch": "Your best match",
+    "nextquestiontext": "Next question"
+}

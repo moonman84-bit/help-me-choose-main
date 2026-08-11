@@ -1,0 +1,211 @@
+{
+  "Galaxy Z Fold8": {
+    "price": [
+      {
+        "pricetext": "Vanaf 1.999,00"
+      }
+    ],
+    "why": [
+      {
+        "titletext": "Waarom we denken dat je deze telefoon geweldig zult vinden",
+        "introtext": "Je perfecte metgezel voor een leven vol cultuur, trends en ontdekkingen, ontworpen om de inspiratie te laten stromen waar je ook bent.",
+        "reasons": [
+          {
+            "reasonone": "Een scherm gemaakt voor content: levendig en geoptimaliseerd voor scrollen, kijken en ontdekken",
+            "reasontwo": "Kracht ontmoet draagbaarheid: een geweldige balans tussen prestaties en een ontwerp dat overal met je meegaat",
+            "reasonthree": "Onze lichtste ingeklapte telefoon ooit: robuust en betrouwbaar, keer op keer"
+          }
+        ]
+      }
+    ],
+    "keyfeatures": [
+      {
+        "title" : "Belangrijkste features",
+        "design": "Ontwerp: unieke, nieuwe foldable vorm met 7.6-inch hoofdscherm",
+        "battery": "Batterij: Tot 26 uur videoweergave",
+        "processor": "",
+        "durability": "Robuustheid: Armor Aluminum-frame biedt verbeterde bescherming",
+        "camera": "Camera: 50 MP Ultra Wide-camera voor foto's van hoge kwaliteit"
+      }
+    ],
+     "colors": [
+      {
+        "hex": "#3c5b8a",
+        "name": "Blue Shadow",
+        "sku": "SM-F766BDBGEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_1_MainImage.jpg",
+        "image1": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_2_Dimensions.jpg",
+        "image2": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_3_Colours.jpg",
+        "image3": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_4_FrontandBack.jpg",
+        "image4": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_5_ClosedFront.jpg",
+        "image5": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_6_ClosedBack.jpg",
+        "image6": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_7_Camera.jpg",
+        "image7": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_8_AllStates.jpg",
+        "image8": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_9_AllStatesOverlap.jpg"
+      }
+    ],
+    "storage": [
+      {
+        "optionLocalName": "256 GB",
+        "optionValue": "256"
+      },
+      {
+        "optionLocalName": "512 GB",
+        "optionValue": "512"
+      }
+    ],
+    "productLink": [
+      {
+        "buyLink": "https://www.samsung.com/be/smartphones/galaxy-z-fold8/buy/",
+        "learnLink": "https://www.samsung.com/be/smartphones/galaxy-z-fold8/"
+      }
+    ],
+      "productLinkText": [
+      {
+        "buynowText": "Kopen",
+        "learnLink": "Ontdek meer "
+      }
+    ]
+  },
+  "Galaxy Z Flip8": {
+     "price": [
+      {
+       "pricetext": "Vanaf 1.299,00"
+      }
+    ],
+    "why": [
+      {
+        "titletext": "Waarom we denken dat je deze telefoon geweldig zult vinden",
+        "introtext": "Ontworpen voor degenen die een telefoon willen die past bij hun vibe. Stijlvol, expressief en klaar om te gaan waar het leven je ook brengt.",
+        "reasons": [
+          {
+            "reasonone": "Compact en zakvriendelijk: klein genoeg om overal mee naartoe te nemen, zonder concessies te doen aan stijl",
+            "reasontwo": "Een flipscherm gemaakt voor selfies: leg jezelf op je best vast, wanneer het moment daar om vraagt",
+            "reasonthree": "Maak het jouw eigen: een scala aan kleuren en accessoires die bij je persoonlijkheid passen"
+
+          }
+        ]
+      }
+    ],
+    "keyfeatures": [
+      {
+        "title" : "Belangrijkste features",
+        "design": "Ontwerp: onze lichtste en dunste Flip ooit, slechts 180 gram en 6.1 millimeter",
+        "battery": "Batterij: tot 31 uur videoweergave ",
+        "processor": "Processor: Krachtige Exynos 2600-processor ",
+        "durability": "Robuustheid: Armor Aluminum-frame biedt verbeterde bescherming",
+        "camera": ""
+      }
+    ],
+     "colors": [
+      {
+        "hex": "#212721",
+        "name": "Black",
+        "sku": "SM-F761BZKGEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_1_MainImage.jpg",
+        "image1": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_2_Dimensions.jpg",
+        "image2": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_3_Colours.jpg",
+        "image3": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_4_Open.jpg",
+        "image4": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_5_OpenHalf.jpg",
+        "image5": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_6_OpenandClosed.jpg",
+        "image6": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_7_AllStates.jpg",
+        "image7": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_8_Camera.jpg",
+        "image8": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_9_AllStates2.jpg"
+      }
+    ],
+    "storage": [
+      {
+        "optionLocalName": "128 GB",
+        "optionValue": "128"
+      },
+      {
+        "optionLocalName": "256 GB",
+        "optionValue": "256"
+      }
+    ],
+    "productLink": [
+      {
+        "buyLink": "https://www.samsung.com/be/smartphones/galaxy-z-flip8/buy/",
+        "learnLink": "https://www.samsung.com/be/smartphones/galaxy-z-flip8/"
+      }
+    ],
+      "productLinkText": [
+      {
+        "buynowText": "Kopen",
+        "learnLink": "Ontdek meer "
+      }
+    ]
+  },
+  "Galaxy Z Fold8 Ultra": {
+       "price": [
+      {
+        "pricetext": "Vanaf 2.199,00"
+      }
+    ],
+    "why": [
+      {
+        "titletext": "Waarom we denken dat je deze telefoon geweldig zult vinden",
+        "introtext": "Je ultieme productiviteitskrachtpatser, ontworpen voor degenen die het beste eisen en een telefoon nodig hebben die elke uitdaging van de dag aankan.",
+        "reasons": [
+          {
+            "reasonone": "Een ruim scherm: multitask moeiteloos met vensters naast elkaar",
+            "reasontwo": "Ongeëvenaarde kracht en batterijduur: de krachtigste opvouwbare telefoon met een batterij die lang meegaat",
+            "reasonthree": "Pro-grade camera: prachtige foto's in elke situatie"
+          }
+        ]
+      }
+    ],
+    "keyfeatures": [
+      {
+        "title" : "Belangrijkste features",
+        "design": "Design: Ruim 8-inch hoofdscherm voor maximale productiviteit",
+        "battery": "Batterij: Tot 27 uur videoweergave",
+        "processor": "Prestaties: Krachtige Snapdragon 8 Elite Gen 5 for Galaxy-processor",
+        "durability": "",
+        "camera": "Camera: 200 MP groothoekcamera en 8K-videomogelijkheid"
+      }
+    ],
+      "colors": [
+      {
+        "hex": "#3c5b8a",
+        "name": "Violet shadow",
+        "sku": "SM-F966BDBBEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_1_MainImage.jpg",
+        "image1": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_2_Dimensions.jpg",
+        "image2": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_3_Colours.jpg",
+        "image3": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_4_FrontandBack.jpg",
+        "image4": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_5_Closed.jpg",
+        "image5": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_6_Open.jpg",
+        "image6": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_7_Camera.jpg",
+        "image7": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_8_SideView.jpg",
+        "image8": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_9_AllStates.jpg"
+      }
+    ],
+    "storage": [
+      {
+        "optionLocalName": "256 GB",
+        "optionValue": "256"
+      },
+      {
+        "optionLocalName": "512 GB",
+        "optionValue": "512"
+      },
+      {
+        "optionLocalName": "1 TB",
+        "optionValue": "1024"
+      }
+    ],
+    "productLink": [
+      {
+        "buyLink": "https://www.samsung.com/be/smartphones/galaxy-z-fold8-ultra/buy/",
+        "learnLink": "https://www.samsung.com/be/smartphones/galaxy-z-fold8-ultra/"
+      }
+    ],
+      "productLinkText": [
+      {
+        "buynowText": "Kopen",
+        "learnLink": "Ontdek meer "
+      }
+    ]
+  }
+}

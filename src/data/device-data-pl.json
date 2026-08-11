@@ -1,0 +1,212 @@
+{
+  "Galaxy Z Fold8": {
+    "price": [
+      {
+        "pricetext": "Od 291,63 zł/mies. w 30 ratach lub 8 749,00 zł"
+      }
+    ],
+    "why": [
+      {
+        "titletext": "Dlaczego uważamy, że pokochasz Galaxy Z Fold8?",
+        "introtext": "Idealny towarzysz życia pełnego kultury, trendów i odkryć, stworzony, by dostarczać Ci inspiracji, gdziekolwiek jesteś.",
+        "reasons": [
+          {
+            "reasonone": "Ekran stworzony do oglądania treści: żywy i zoptymalizowany do przewijania, oglądania i odkrywania",
+            "reasontwo": "Moc i poręczność: doskonała równowaga między wydajnością a konstrukcją, która pasuje do Ciebie wszędzie",
+            "reasonthree": "Nasz najlżejszy jak dotąd składany smartfon: wytrzymały i niezawodny"
+          }
+        ]
+      }
+    ],
+    "keyfeatures": [
+      {
+        "title" : "Najważniejsze funkcje",
+        "design": "Design: unikalny, nowy, składany design z 7,6-calowym ekranem głównym",
+        "battery": "Bateria: Do 26 godzin odtwarzania wideo",
+        "processor": "",
+        "durability": "Wytrzymałość: ramka Armor Aluminum zapewnia lepszą ochronę",
+        "camera": "Aparat: Ultraszerokokątny aparat 50 MP do robienia zdjęć wysokiej jakości"
+      }
+    ],
+    "colors": [
+      {
+        "hex": "#3c5b8a",
+        "name": "Blue Shadow",
+        "sku": "SM-F766BDBGEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_1_MainImage.jpg",
+        "image1": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_2_Dimensions.jpg",
+        "image2": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_3_Colours.jpg",
+        "image3": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_4_FrontandBack.jpg",
+        "image4": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_5_ClosedFront.jpg",
+        "image5": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_6_ClosedBack.jpg",
+        "image6": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_7_Camera.jpg",
+        "image7": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_8_AllStates.jpg",
+        "image8": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_9_AllStatesOverlap.jpg"
+      }
+    ],
+    "storage": [
+      {
+        "optionLocalName": "256 GB",
+        "optionValue": "256"
+      },
+      {
+        "optionLocalName": "512 GB",
+        "optionValue": "512"
+      }
+    ],
+    "productLink": [
+      {
+        "buyLink": "https://www.samsung.com/pl/smartphones/galaxy-z-fold8/buy/",
+        "learnLink": "https://www.samsung.com/pl/smartphones/galaxy-z-fold8/"
+      }
+    ],
+      "productLinkText": [
+      {
+        "buynowText": "Kup teraz",
+        "learnLink": "Dowiedz się więcej"
+      }
+    ]
+  },
+  "Galaxy Z Flip8": {
+     "price": [
+      {
+        "pricetext": "Od 189,97 zł/mies. w 30 ratach lub 5 699,00 zł"
+      }
+    ],
+    "why": [
+      {
+        "titletext": "Dlaczego uważamy, że pokochasz Galaxy Z Flip8?",
+        "introtext": "Zaprojektowany dla tych, którzy chcą smartfona, który pasuje do ich stylu. Stylowy, wyrazisty i gotowy do użycia, gdziekolwiek jesteś.",
+        "reasons": [
+          {
+            "reasonone": "Kompaktowy i mieszczący się w kieszeni: wystarczająco mały, by zabrać go wszędzie",
+            "reasontwo": "Ekran stworzony do selfie: uchwyć siebie w najlepszej formie, kiedy tylko zechcesz",
+            "reasonthree": "Spersonalizuj go: szeroki wybór kolorów i akcesoriów, które dopasują się do Twojej osobowości"
+
+          }
+        ]
+      }
+    ],
+    "keyfeatures": [
+      {
+        "title" : "Najważniejsze funkcje",
+        "design": "Konstrukcja: nasz najlżejszy i najsmuklejszy flip w historii – 180 gramów i 6,1 milimetra grubości",
+        "battery": "Bateria: do 31 godzin odtwarzania wideo",
+        "processor": "Procesor: Wydajny procesor Exynos 2600",
+        "durability": "Wytrzymałość: ramka Armor Aluminum zapewnia lepszą ochronę",
+        "camera": ""
+      }
+    ],
+     "colors": [
+      {
+        "hex": "#212721",
+        "name": "Black",
+        "sku": "SM-F761BZKGEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_1_MainImage.jpg",
+        "image1": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_2_Dimensions.jpg",
+        "image2": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_3_Colours.jpg",
+        "image3": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_4_Open.jpg",
+        "image4": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_5_OpenHalf.jpg",
+        "image5": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_6_OpenandClosed.jpg",
+        "image6": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_7_AllStates.jpg",
+        "image7": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_8_Camera.jpg",
+        "image8": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_9_AllStates2.jpg"
+      }
+    ],
+    "storage": [
+      {
+        "optionLocalName": "128 GB",
+        "optionValue": "128"
+      },
+      {
+        "optionLocalName": "256 GB",
+        "optionValue": "256"
+      }
+    ],
+    "productLink": [
+      {
+        "buyLink": "https://www.samsung.com/pl/smartphones/galaxy-z-flip8/buy/",
+        "learnLink": "https://www.samsung.com/pl/smartphones/galaxy-z-flip8/"
+      }
+    ],
+      "productLinkText": [
+      {
+        "buynowText": "Kup teraz",
+        "learnLink": "Dowiedz się więcej"
+      }
+    ]
+    
+  },
+  "Galaxy Z Fold8 Ultra": {
+       "price": [
+      {
+        "pricetext": "Od 406,63 zł/mies. w 30 ratach lub 12 199,00 zł"
+      }
+    ],
+    "why": [
+      {
+        "titletext": "Dlaczego uważamy, że pokochasz Galaxy Z Fold8 Ultra?",
+        "introtext": "Potężne narzędzie do zwiększania produktywności, zaprojektowane dla tych, którzy wymagają tego, co najlepsze i potrzebują smartfona, który dotrzyma im kroku każdego dnia.",
+        "reasons": [
+          {
+            "reasonone": "Rozległy ekran: bezproblemowe wykonywanie wielu zadań jednocześnie na dwóch ekranach",
+            "reasontwo": "Niezrównana moc i bateria: najmocniejszy składany smartfon Galaxy z długim czasem pracy baterii",
+            "reasonthree": "Profesjonalny aparat: doskonałe zdjęcia w każdej sytuacji"
+          }
+        ]
+      }
+    ],
+    "keyfeatures": [
+      {
+        "title" : "Najważniejsze funkcje",
+        "design": "Design: Duży, 8-calowy ekran główny dla maksymalnej produktywności",
+        "battery": "Bateria: Do 27 godzin odtwarzania wideo",
+        "processor": "Wydajność: Wydajny procesor Snapdragon 8 Elite Gen 5 dla Galaxy",
+        "durability": "",
+        "camera": "Aparat: Szerokokątny aparat 200 MP i możliwość nagrywania wideo w rozdzielczości 8K"
+      }
+    ],
+    "colors": [
+      {
+        "hex": "#3c5b8a",
+        "name": "Violet shadow",
+        "sku": "SM-F966BDBBEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_1_MainImage.jpg",
+        "image1": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_2_Dimensions.jpg",
+        "image2": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_3_Colours.jpg",
+        "image3": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_4_FrontandBack.jpg",
+        "image4": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_5_Closed.jpg",
+        "image5": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_6_Open.jpg",
+        "image6": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_7_Camera.jpg",
+        "image7": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_8_SideView.jpg",
+        "image8": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_9_AllStates.jpg"
+      }
+    ],
+    "storage": [
+      {
+        "optionLocalName": "256 GB",
+        "optionValue": "256"
+      },
+      {
+        "optionLocalName": "512 GB",
+        "optionValue": "512"
+      },
+      {
+        "optionLocalName": "1 TB",
+        "optionValue": "1024"
+      }
+    ],
+    "productLink": [
+      {
+        "buyLink": "https://www.samsung.com/pl/smartphones/galaxy-z-fold8-ultra/buy/",
+        "learnLink": "https://www.samsung.com/pl/smartphones/galaxy-z-fold8-ultra/"
+      }
+    ],
+      "productLinkText": [
+      {
+        "buynowText": "Kup teraz",
+        "learnLink": "Dowiedz się więcej"
+      }
+    ]
+  }
+}

@@ -1,0 +1,160 @@
+{
+    "welcomeTitle": "Need help finding the right foldable?",
+    "welcomeText": "Answer a few questions to find your new foldable",
+    "startButtonText": "Find my foldable ",
+    "question1Title": "Cum îți folosești în principal telefonul în fiecare zi?",
+    "question1Choices": [
+        {
+            "option": "Lucru, jocuri și îndeplinirea rapidă a sarcinilor",
+            "id": "dailyuse",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Streaming video, navigarea pe rețelele de socializare și descoperirea de conținut nou",
+            "id": "leisure",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Selfie-uri și crearea de conținut",
+            "id": "photography",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question2Title": "Ce contează cel mai mult la designul telefonului tău?",
+    "question2Choices": [
+        {
+            "option": "Spațiu maxim pe ecran pentru productivitate maximă",
+            "id": "bigscreen",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Un ecran conceput pentru vizionarea conținutului și navigarea prin el",
+            "id": "browsing",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Un telefon compact care intră ușor în buzunar",
+            "id": "compact",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question3Title": "Ce fel de experiență fotografică contează cel mai mult pentru tine?",
+    "question3Choices": [
+        {
+            "option": "O cameră puternică ce realizează fotografii de calitate profesională în orice situație",
+            "id": "prograde",
+            "value": "2",
+             "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "O cameră fiabilă care surprinde momentele și amintirile de zi cu zit",
+            "id": "selfies",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "O cameră flexibilă și distractivă, pentru selfie-uri, rețele de socializare și videoclipuri",
+            "id": "video",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question4Title": "Cât de importantă este autonomia bateriei pentru tine?",
+    "question4Choices": [
+        {
+            "option": "Am nevoie de un telefon care să facă față unei utilizări intense pe tot parcursul zilei",
+            "id": "heavy",
+            "value": "2",
+            "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "Folosesc telefonul în mod regulat, dar nu îl forțez prea tare",
+            "id": "travelling",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "Prefer un telefon mai mic și îl pot încărca când este nevoie",
+            "id": "regular",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question5Title": "Care afirmație te descrie cel mai bine?",
+    "question5Choices": [
+        {
+            "option": "Sunt o persoană practică: telefonul meu este un instrument pentru lucru, productivitate și multitasking",
+            "id": "practical",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Sunt o persoană curioasă: telefonul meu mă ține conectat la cultură și ultimele tendințe",
+            "id": "curious",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Sunt o persoană plină de viață: îmi doresc ca telefonul meu să îmi reflecte stilul și personalitatea",
+            "id": "vibrant",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question6Title": "What best describes your storage needs?",
+    "question6Choices": [
+        {
+            "option": "I store lots of apps, downloads and files on my phone",
+            "id": "download",
+            "value": "2",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "My camera roll is full of photos and videos",
+            "id": "photos",
+            "value": "4",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I use a mix of local and cloud storage",
+            "id": "cloud",
+            "value": "6",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I don't tend to need a lot of storage on my phone",
+            "id": "noneed",
+            "value": "8",
+            "category": "",
+            "points": ""
+        }
+    ],
+    "resultsbuttontext": "See my result",
+    "loadingTitle": "Pe baza răspunsurilor tale, credem că o să-ți placă",
+    "bestmatch": "Your best match",
+    "nextquestiontext": "Next question"
+}

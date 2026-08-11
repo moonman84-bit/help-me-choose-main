@@ -1,0 +1,160 @@
+{
+    "welcomeTitle": "Need help finding the right foldable?",
+    "welcomeText": "Answer a few questions to find your new foldable",
+    "startButtonText": "Find my foldable ",
+    "question1Title": "Kaip dažniausiai kasdien naudojatės savo telefonu?",
+    "question1Choices": [
+        {
+            "option": "Darbas, žaidimai ir užduotys",
+            "id": "dailyuse",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Vaizdo įrašų transliavimas, naršymas socialiniuose tinkluose ir naujo turinio paieška",
+            "id": "leisure",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Asmenukių darymas ir turinio kūrimas",
+            "id": "photography",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question2Title": "Kas svarbiausia jūsų telefono konstrukcijoje?",
+    "question2Choices": [
+        {
+            "option": "Maksimalus ekrano dydis didesniam našumui",
+            "id": "bigscreen",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Ekranas, sukurtas turiniui žiūrėti ir naršyti",
+            "id": "browsing",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Kompaktiškas telefonas, kuris lengvai telpa į mano kišenę",
+            "id": "compact",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question3Title": "Kokia fotoaparato patirtis jums svarbiausia?",
+    "question3Choices": [
+        {
+            "option": "Galinga kamera, kuri bet kokiomis sąlygomis daro pro-grade nuotraukas",
+            "id": "prograde",
+            "value": "2",
+             "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "Patikimas fotoaparatas, įamžinantis kasdienybės akimirkas ir prisiminimus",
+            "id": "selfies",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "Universali smagi kamera asmenukėms, socialiniams tinklams ir vaizdo įrašams",
+            "id": "video",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question4Title": "Kiek jums svarbus akumuliatoriaus veikimo laikas?",
+    "question4Choices": [
+        {
+            "option": "Man reikia telefono, kuris atlaikytų intensyvų naudojimą visą dieną",
+            "id": "heavy",
+            "value": "2",
+            "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "Naudojuosi savo telefonu reguliariai, bet neapkraunu jo per daug",
+            "id": "travelling",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "Man labiau patinka mažesnis telefonas ir galiu jį įkrauti, kai reikia",
+            "id": "regular",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question5Title": "Kas jus geriausiai apibūdina?",
+    "question5Choices": [
+        {
+            "option": "Esu praktiškas žmogus – mano telefonas yra įrankis darbui, našumui ir kelioms užduotims vienu metu atlikti",
+            "id": "practical",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Esu smalsus žmogus – mano telefonas padeda man neatsilikti nuo kultūros ir tendencijų",
+            "id": "curious",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Esu ryški asmenybė – noriu, kad mano telefonas atspindėtų mano stilių ir asmenybę",
+            "id": "vibrant",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question6Title": "What best describes your storage needs?",
+    "question6Choices": [
+        {
+            "option": "I store lots of apps, downloads and files on my phone",
+            "id": "download",
+            "value": "2",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "My camera roll is full of photos and videos",
+            "id": "photos",
+            "value": "4",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I use a mix of local and cloud storage",
+            "id": "cloud",
+            "value": "6",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I don't tend to need a lot of storage on my phone",
+            "id": "noneed",
+            "value": "8",
+            "category": "",
+            "points": ""
+        }
+    ],
+    "resultsbuttontext": "See my result",
+    "loadingTitle": "Remdamiesi jūsų atsakymais manome, kad jums patiks",
+    "bestmatch": "Your best match",
+    "nextquestiontext": "Next question"
+}

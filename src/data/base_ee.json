@@ -1,0 +1,160 @@
+{
+    "welcomeTitle": "Need help finding the right foldable?",
+    "welcomeText": "Answer a few questions to find your new foldable",
+    "startButtonText": "Find my foldable ",
+    "question1Title": "Kuidas sa oma telefoni igapäevaselt kasutad?",
+    "question1Choices": [
+        {
+            "option": "Töö, mängimine ja ülesannete kiire tegemine",
+            "id": "dailyuse",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Videote voogedastus, sotsiaalmeedia sirvimine ja uue sisu avastamine",
+            "id": "leisure",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Selfide tegemine ja sisu loomine",
+            "id": "photography",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question2Title": "Mis on sinu telefoni disaini juures kõige olulisem?",
+    "question2Choices": [
+        {
+            "option": "Maksimaalne ekraanipind maksimaalse tootlikkuse jaoks",
+            "id": "bigscreen",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Ekraan, mis on loodud sisu vaatamiseks ja sirvimiseks",
+            "id": "browsing",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Kompaktne telefon, mis libiseb kergesti taskusse",
+            "id": "compact",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question3Title": "Milline kaamerakogemus on sinu jaoks kõige olulisem?",
+    "question3Choices": [
+        {
+            "option": "Võimas kaamera, mis teeb profitasemel fotosid igas olukorras",
+            "id": "prograde",
+            "value": "2",
+             "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "Usaldusväärne kaamera, mis jäädvustab igapäevaseid hetki ja mälestusi",
+            "id": "selfies",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "Paindlik ja lõbus kaamera selfide, sotsiaalmeedia ja video jaoks",
+            "id": "video",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question4Title": "Kui oluline on aku kestvus sinu jaoks?",
+    "question4Choices": [
+        {
+            "option": "Vajan telefoni, mis peab vastu terve päeva intensiivsel kasutamisel",
+            "id": "heavy",
+            "value": "2",
+            "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "Kasutan oma telefoni regulaarselt, kuid ei koorma seda liialt",
+            "id": "travelling",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "Eelistan väiksemat telefoni ja saan vajadusel laadida",
+            "id": "regular",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question5Title": "Milline kirjeldab sind kõige paremini?",
+    "question5Choices": [
+        {
+            "option": "Olen praktiline inimene – minu telefon on tööriist töö, tootlikkuse ja multitegumtöö jaoks",
+            "id": "practical",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Olen uudishimulik inimene – mu telefon hoiab mind kultuuri ja trendidega kursis",
+            "id": "curious",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "I'm a vibrant person - I want my phone to reflect my style and personality",
+            "id": "vibrant",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question6Title": "What best describes your storage needs?",
+    "question6Choices": [
+        {
+            "option": "I store lots of apps, downloads and files on my phone",
+            "id": "download",
+            "value": "2",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "My camera roll is full of photos and videos",
+            "id": "photos",
+            "value": "4",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I use a mix of local and cloud storage",
+            "id": "cloud",
+            "value": "6",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I don't tend to need a lot of storage on my phone",
+            "id": "noneed",
+            "value": "8",
+            "category": "",
+            "points": ""
+        }
+    ],
+    "resultsbuttontext": "See my result",
+    "loadingTitle": "Olen särav inimene – tahan, et mu telefon peegeldaks mu stiili ja isiksust",
+    "bestmatch": "Your best match",
+    "nextquestiontext": "Next question"
+}

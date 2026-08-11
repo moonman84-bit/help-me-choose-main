@@ -1,0 +1,160 @@
+{
+    "welcomeTitle": "Имаш нужда от помощ, за да избереш подходящия сгъваем телефон?",
+    "welcomeText": "Отговори на няколко върпоса, за да откриеш подходящия сгъваем телефон",
+    "startButtonText": "Намери подходящия за мен",
+    "question1Title": "Как най‑често използваш телефона си всеки ден?",
+    "question1Choices": [
+        {
+            "option": "Работа, гейминг и бързо справяне със задачи",
+            "id": "dailyuse",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Гледане на видео, скролване в социалните мрежи и откриване на ново съдържание",
+            "id": "leisure",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Правене на селфита и създаване на съдържание",
+            "id": "photography",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question2Title": "Кое е най‑важното за теб в дизайна на телефона?",
+    "question2Choices": [
+        {
+            "option": "Максимално пространство на екрана за максимална продуктивност",
+            "id": "bigscreen",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Максимално пространство на екрана за максимална продуктивност",
+            "id": "browsing",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Компактен телефон, който лесно се побира в джоба",
+            "id": "compact",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question3Title": "Компактен телефон, който лесно се побира в джоба",
+    "question3Choices": [
+        {
+            "option": "Мощна камера, която прави професионални снимки във всякакви условия",
+            "id": "prograde",
+            "value": "2",
+             "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "Надеждна камера за всекидневни моменти и спомени",
+            "id": "selfies",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "Надеждна камера за всекидневни моменти и спомени",
+            "id": "video",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question4Title": "Колко важен е животът на батерията за теб? ",
+    "question4Choices": [
+        {
+            "option": "Имам нужда от телефон, който издържа на интензивно натоварване през целия ден  ",
+            "id": "heavy",
+            "value": "2",
+            "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "Използвам телефона си редовно, но не го натоварвам прекалено",
+            "id": "travelling",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "Предпочитам по‑малък телефон и мога да го зареждам при нужда",
+            "id": "regular",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question5Title": "Кое описание те характеризира най‑добре?",
+    "question5Choices": [
+        {
+            "option": "Аз съм практичен човек – използвам телефона си за работа, продуктивност и мултитаскинг",
+            "id": "practical",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Аз съм любопитен човек – телефонът ме държи свързан с културата и тенденциите",
+            "id": "curious",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Аз съм енергичен човек – искам телефонът ми да отразява моя стил и личност",
+            "id": "vibrant",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question6Title": "What best describes your storage needs?",
+    "question6Choices": [
+        {
+            "option": "I store lots of apps, downloads and files on my phone",
+            "id": "download",
+            "value": "2",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "My camera roll is full of photos and videos",
+            "id": "photos",
+            "value": "4",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I use a mix of local and cloud storage",
+            "id": "cloud",
+            "value": "6",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I don't tend to need a lot of storage on my phone",
+            "id": "noneed",
+            "value": "8",
+            "category": "",
+            "points": ""
+        }
+    ],
+    "resultsbuttontext": "Виж резултата",
+    "loadingTitle": "Въз основа на отговорите Ви смятаме, че ще Ви хареса",
+     "bestmatch": "Най-подходящият за теб",
+    "nextquestiontext": "Следващ въпрос"
+}

@@ -1,0 +1,161 @@
+{
+    "welcomeTitle": "Need help finding the right foldable?",
+    "welcomeText": "Answer a few questions to find your new foldable",
+    "startButtonText": "Find my foldable ",
+    "question1Title": "Mihin käytät puhelintasi eniten päivittäin?",
+    "question1Choices": [
+        {
+            "option": "Työhön, pelaamiseen ja tehtävien viemiseen maaliin",
+            "id": "dailyuse",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Videoiden suoratoisto, sosiaalisen median selaaminen ja uuden sisällön löytäminen",
+            "id": "leisure",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Selfieiden ottaminen ja sisällön luominen",
+            "id": "photography",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question2Title": "Mikä on sinulle tärkeintä puhelimesi muotoilussa?",
+    "question2Choices": [
+        {
+            "option": "Enemmän näyttötilaa, enemmän tuottavuutta",
+            "id": "bigscreen",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Näyttö sisällön katseluun ja selailuun",
+            "id": "browsing",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Kompakti puhelin, joka sujahtaa helposti taskuuni",
+            "id": "compact",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question3Title": "What kind of camera experience matters most to you?",
+    "question3Choices": [
+        {
+            "option": "I want the best possible pro-grade photos in any situation",
+            "id": "prograde",
+            "value": "2",
+             "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "I mostly take selfies and social media content",
+            "id": "selfies",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "I regularly create video content",
+            "id": "video",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question4Title": "Mikä kameran käytössä on sinulle tärkeintä?",
+    "question4Choices": [
+        {
+            "option": "Tehokas kamera ottaa ammattilaistasoisia kuvia kaikissa tilanteissa",
+            "id": "heavy",
+            "value": "2",
+            "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "Luotettava kamera, joka ikuistaa arjen hetket ja muistot",
+            "id": "travelling",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "Joustava, hauska kamera selfien, sosiaalisen median ja videon kuvaamiseen",
+            "id": "regular",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question5Title": "Kuinka tärkeää akunkesto on sinulle?",
+    "question5Choices": [
+        {
+            "option": "Tarvitsen puhelimen, joka kestää kovaa käyttöä koko päivän",
+            "id": "practical",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Käytän puhelintani säännöllisesti, mutta en rasita sitä liikaa",
+            "id": "curious",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Pidän pienemmästä puhelimesta ja voin ladata sitä tarvittaessa",
+            "id": "vibrant",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question6Title": "What best describes your storage needs?",
+    "question6Choices": [
+        {
+            "option": "I store lots of apps, downloads and files on my phone",
+            "id": "download",
+            "value": "2",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "My camera roll is full of photos and videos",
+            "id": "photos",
+            "value": "4",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I use a mix of local and cloud storage",
+            "id": "cloud",
+            "value": "6",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I don't tend to need a lot of storage on my phone",
+            "id": "noneed",
+            "value": "8",
+            "category": "",
+            "points": ""
+        }
+    ],
+    "resultsbuttontext": "See my result",
+    "loadingTitle": "Vastaustesi perusteella uskomme, että tulet pitämään tästä",
+    "bestmatch": "Your best match",
+    "nextquestiontext": "Next question"
+  
+}

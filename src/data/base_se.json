@@ -1,0 +1,160 @@
+{
+    "welcomeTitle": "Need help finding the right foldable?",
+    "welcomeText": "Answer a few questions to find your new foldable",
+    "startButtonText": "Find my foldable ",
+    "question1Title": "Hur använder du din mobil mest varje dag?",
+    "question1Choices": [
+        {
+            "option": "Jobb, gaming och att beta av uppgifter",
+            "id": "dailyuse",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Streama videor, surfa på sociala medier och upptäcka nytt innehåll",
+            "id": "leisure",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Ta selfies och skapa innehåll",
+            "id": "photography",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question2Title": "Vad är viktigast för dig i designen på din mobil?",
+    "question2Choices": [
+        {
+            "option": "Maximal skärmyta för maximal produktivitet",
+            "id": "bigscreen",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "En skärm skapad för att titta och surfa på innehåll",
+            "id": "browsing",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "En kompakt mobil som lätt glider ner i min ficka",
+            "id": "compact",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question3Title": "Vilken kameraupplevelse är viktigast för dig?",
+    "question3Choices": [
+        {
+            "option": "En kraftfull kamera som tar proffsbilder i alla lägen",
+            "id": "prograde",
+            "value": "2",
+            "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "En pålitlig kamera som fångar vardagens ögonblick och minnen",
+            "id": "selfies",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "En flexibel och rolig kamera för selfies, sociala medier och video",
+            "id": "video",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question4Title": "Hur viktig är batteritiden för dig?",
+    "question4Choices": [
+        {
+            "option": "Jag behöver en mobil som klarar intensiv användning hela dagen",
+            "id": "heavy",
+            "value": "2",
+            "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "Jag använder min mobil regelbundet, men jag pressar den inte särskilt hårt",
+            "id": "travelling",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "Jag föredrar en mindre mobil och kan ladda vid behov",
+            "id": "regular",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question5Title": "Vilket beskriver dig bäst?",
+    "question5Choices": [
+        {
+            "option": "Jag är en praktisk person - min mobil är ett verktyg för jobb, produktivitet och multitasking",
+            "id": "practical",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Jag är en nyfiken person - min mobil håller mig i kontakt med kultur och trender",
+            "id": "curious",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Jag är en färgstark person - jag vill att min mobil ska spegla min stil och personlighet",
+            "id": "vibrant",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question6Title": "What best describes your storage needs?",
+    "question6Choices": [
+        {
+            "option": "I store lots of apps, downloads and files on my phone",
+            "id": "download",
+            "value": "2",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "My camera roll is full of photos and videos",
+            "id": "photos",
+            "value": "4",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I use a mix of local and cloud storage",
+            "id": "cloud",
+            "value": "6",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I don't tend to need a lot of storage on my phone",
+            "id": "noneed",
+            "value": "8",
+            "category": "",
+            "points": ""
+        }
+    ],
+    "resultsbuttontext": "See my result",
+    "loadingTitle": "Utifrån dina svar tror vi att du kommer att älska",
+    "bestmatch": "Your best match",
+    "nextquestiontext": "Next question"
+}

@@ -1,0 +1,161 @@
+{
+    "welcomeTitle": "Heb je hulp nodig bij het vinden van de juiste Foldable telefoon?",
+    "welcomeText": "Beantwoord een paar vragen om je nieuwe Foldable telefoon te vinden",
+    "startButtonText": "Zoek mijn foldable",
+    "question1Title": "Hoe gebruik je je telefoon voornamelijk elke dag?",
+    "question1Choices": [
+        {
+            "option": "Werk, gamen en taken wegwerken",
+            "id": "dailyuse",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Video's streamen, sociale media bekijken en nieuwe content ontdekken",
+            "id": "leisure",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Selfies nemen en content creëren",
+            "id": "photography",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question2Title": "Wat is het belangrijkste in het ontwerp van je telefoon?",
+    "question2Choices": [
+        {
+            "option": "Maximale schermruimte voor maximale productiviteit",
+            "id": "bigscreen",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Een scherm gemaakt voor het bekijken en browsen van content",
+            "id": "browsing",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Een compacte telefoon die gemakkelijk in mijn zak past",
+            "id": "compact",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question3Title": "Welke camera-ervaring is voor jou het belangrijkst?",
+    "question3Choices": [
+        {
+            "option": "Een krachtige camera die in elke situatie pro-grade foto's maakt",
+            "id": "prograde",
+            "value": "2",
+             "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "Een betrouwbare camera die alledaagse momenten en herinneringen vastlegt",
+            "id": "selfies",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "Een flexibele, leuke camera voor selfies, sociale media en video",
+            "id": "video",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question4Title": "Hoe belangrijk is batterijduur voor jou? ",
+    "question4Choices": [
+        {
+            "option": "Ik heb een telefoon nodig die de hele dag intensief gebruik aankan",
+            "id": "heavy",
+            "value": "2",
+            "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "Ik gebruik mijn telefoon regelmatig, maar niet heel intensief",
+            "id": "travelling",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "Ik geef de voorkeur aan een kleinere telefoon en kan opladen wanneer nodig",
+            "id": "regular",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question5Title": "Welke omschrijving past het best bij je?",
+    "question5Choices": [
+        {
+            "option": "Ik ben een praktisch persoon - mijn telefoon is een hulpmiddel voor werk, productiviteit en multitasking",
+            "id": "practical",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Ik ben een nieuwsgierig persoon - mijn telefoon houdt me verbonden met cultuur en trends",
+            "id": "curious",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Ik ben een levendig persoon - ik wil dat mijn telefoon mijn stijl en persoonlijkheid weerspiegelt",
+            "id": "vibrant",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question6Title": "What best describes your storage needs?",
+    "question6Choices": [
+        {
+            "option": "I store lots of apps, downloads and files on my phone",
+            "id": "download",
+            "value": "2",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "My camera roll is full of photos and videos",
+            "id": "photos",
+            "value": "4",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I use a mix of local and cloud storage",
+            "id": "cloud",
+            "value": "6",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I don't tend to need a lot of storage on my phone",
+            "id": "noneed",
+            "value": "8",
+            "category": "",
+            "points": ""
+        }
+    ],
+    "resultsbuttontext": "Bekijk mijn resultaat",
+    "loadingTitle": "Op basis van je antwoorden denken we dat je dit geweldig zult vinden",
+      "bestmatch": "Jouw beste match",
+    "nextquestiontext": "Volgende vraag"
+}
+    

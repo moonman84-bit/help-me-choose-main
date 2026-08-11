@@ -1,0 +1,220 @@
+{
+  "Galaxy Z Fold8": {
+    "price": [
+      {
+        "pricetext": "75,17 CHF / Monat bei 24 Monatsraten, total 1.804,00 CHF"
+      }
+    ],
+    "why": [
+      {
+        "titletext": "Warum wir glauben, dass dies das ideale Smartphone für dich ist",
+        "introtext": "Dein idealer Begleiter für ein Leben voller Trends, Kultur und Entdeckungen, der dich überall und jederzeit aufs Neue inspiriert.",
+        "reasons": [
+          {
+            "reasonone": "Ein für Inhalte optimiertes Display: Brillant und ideal fürs Scrollen, Streamen und Entdecken",
+            "reasontwo": "Leistung trifft Handlichkeit: Optimale Balance aus starker Performance und kompaktem Design ",
+            "reasonthree": "Unser bisher leichtestes Foldable: Langlebig und zuverlässig, bei jedem Auf- und Zuklappen"
+          }
+        ]
+      }
+    ],
+    "keyfeatures": [
+      {
+        "title": "Key Features",
+        "design": "Design: Neuer faltbarer Formfaktor mit 7,6 Zoll grossem Hauptdisplay",
+        "battery": "Akku: Bis zu 26 Stunden Videowiedergabe",
+        "processor": "",
+        "durability": "Robustheit: Rahmen aus Armor Aluminum für viel Schutz",
+        "camera": "Kamera: Ultra-Weitwinkel-Kamera mit 50 MP für Aufnahmen, die bgeistern"
+      }
+    ],
+    "colors": [
+      {
+        "hex": "#3c5b8a",
+        "name": "Blue Shadow",
+        "sku": "SM-F766BDBGEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-blue-360x360.webp"
+      },
+      {
+        "hex": "#494a4d",
+        "name": "Jetblack",
+        "sku": "SM-F766BZKGEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-black-360x360.webp"
+      },
+      {
+        "hex": "#ee6779",
+        "name": "Coralred",
+        "sku": "SM-F766BZRGEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-coral-360x360.webp"
+      },
+      {
+        "hex": "#c8dddd",
+        "name": "Mint",
+        "sku": "SM-F766BLGGEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-mint-360x360.webp"
+      }
+    ],
+    "storage": [
+      {
+        "optionLocalName": "256 GB",
+        "optionValue": "256"
+      },
+      {
+        "optionLocalName": "512 GB",
+        "optionValue": "512"
+      }
+    ],
+    "productLink": [
+      {
+        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7/buy/",
+        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7/"
+      }
+    ],
+    "productLinkText": [
+      {
+        "buynowText": "Jetzt kaufen",
+        "learnLink": "Mehr erfahren"
+      }
+    ]
+  },
+  "Galaxy Z Flip8": {
+    "price": [
+      {
+        "pricetext": "51,00 CHF / Monat bei 24 Monatsraten, total 1.224,00 CHF."
+      }
+    ],
+    "why": [
+      {
+        "titletext": "Warum wir glauben, dass dies das ideale Smartphone für dich ist",
+        "introtext": "Das Smartphone für alle, die ihren Style zeigen wollen: immer dabei, ausdrucksstark und bereit für alles, was das Leben bringt.",
+        "reasons": [
+          {
+            "reasonone": "Kompakt und handlich: Klein genug für fast jede Tasche, aber ohne Kompromisse beim Style",
+            "reasontwo": "Ein Flip-Display, das ideal für Selfies ist: Zeig dich von deiner besten Seite, in jedem Moment und an jedem Ort",
+            "reasonthree": "Unterstreiche deine Persönlichkeit: Passe es mit einer grossen Auswahl an Farben und Zubehör ganz an deinen Style an"
+          }
+        ]
+      }
+    ],
+    "keyfeatures": [
+      {
+        "title": "Key Features",
+        "design": "Design: Unser bisher leichtestes und dünnstes Galaxy Flip – mit nur 180 g Gewicht und 6,1 mm Dicke",
+        "battery": "Akku: Bis zu 31 Stunden Videowiedergabe",
+        "processor": "Prozessor: Leistungsstarker Exynos 2600 Prozessor",
+        "durability": "Robustheit: Widerstandsfähiger Rahmen aus Armor Aluminiu",
+        "camera": ""
+      }
+    ],
+    "colors": [
+      {
+        "hex": "#212721",
+        "name": "Black",
+        "sku": "SM-F761BZKGEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_1_MainImage.jpg",
+        "image1": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_2_Dimensions.jpg",
+        "image2": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_3_Colours.jpg",
+        "image3": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_4_Open.jpg",
+        "image4": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_5_OpenHalf.jpg",
+        "image5": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_6_OpenandClosed.jpg",
+        "image6": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_7_AllStates.jpg",
+        "image7": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_8_Camera.jpg",
+        "image8": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_9_AllStates2.jpg"
+      }
+    ],
+    "storage": [
+      {
+        "optionLocalName": "128 GB",
+        "optionValue": "128"
+      },
+      {
+        "optionLocalName": "256 GB",
+        "optionValue": "256"
+      }
+    ],
+    "productLink": [
+      {
+        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7-fe/buy/",
+        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7-fe/"
+      }
+    ],
+    "productLinkText": [
+      {
+        "buynowText": "Jetzt kaufen",
+        "learnLink": "Mehr erfahren"
+      }
+    ]
+  },
+  "Galaxy Z Fold8 Ultra": {
+    "price": [
+      {
+        "pricetext": "82,25 CHF / Monat bei 24 Monatsraten, total 1.974,00 CHF"
+      }
+    ],
+    "why": [
+      {
+        "titletext": "Warum wir glauben, dass dies das ideale Smartphone für dich ist",
+        "introtext": "Dein Kraftpaket für mehr Produktivität, entwickelt für alle, die das Beste erwarten und ein Smartphone brauchen, das mit jedem Moment ihres Tages Schritt hält. ",
+        "reasons": [
+          {
+            "reasonone": "Ein grosszügiges Display: Nahtloses Multitasking mit zwei Fenstern nebeneinander",
+            "reasontwo": "Starke Power und Akkulaufzeit: Unser bisher leistungsstärkstes Foldable mit ausdauerndem Akku ",
+            "reasonthree": "Eine Kamera für höchste Ansprüche: Brillante und beeindruckende Aufnahmen jederzeit und überall"
+          }
+        ]
+      }
+    ],
+    "keyfeatures": [
+      {
+        "title": "Key Features",
+        "design": "Akku: Bis zu 27 Stunden Videowiedergabe",
+        "battery": "Kamera: 200-MP-Weitwinkelkamera, die Videos in 8K aufnehmen kann",
+        "processor": "Performance - Powerful Snapdragon X Elite Gen X for Galaxy processor",
+        "durability": "",
+        "camera": "Leistung: Leistungsstarker Snapdragon® 8 Elite Gen 5 für Galaxy Prozessor"
+      }
+    ],
+    "colors": [
+      {
+        "hex": "#3c5b8a",
+        "name": "Violet shadow",
+        "sku": "SM-F966BDBBEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_1_MainImage.jpg",
+        "image1": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_2_Dimensions.jpg",
+        "image2": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_3_Colours.jpg",
+        "image3": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_4_FrontandBack.jpg",
+        "image4": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_5_Closed.jpg",
+        "image5": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_6_Open.jpg",
+        "image6": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_7_Camera.jpg",
+        "image7": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_8_SideView.jpg",
+        "image8": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_9_AllStates.jpg"
+      }
+    ],
+    "storage": [
+      {
+        "optionLocalName": "256 GB",
+        "optionValue": "256"
+      },
+      {
+        "optionLocalName": "512 GB",
+        "optionValue": "512"
+      },
+      {
+        "optionLocalName": "1 TB",
+        "optionValue": "1024"
+      }
+    ],
+    "productLink": [
+      {
+        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-fold7/buy/",
+        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-fold7/"
+      }
+    ],
+    "productLinkText": [
+      {
+        "buynowText": "Jetzt kaufen",
+        "learnLink": "Mehr erfahren"
+      }
+    ]
+  }
+}

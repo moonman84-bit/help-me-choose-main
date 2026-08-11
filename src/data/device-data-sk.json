@@ -1,0 +1,211 @@
+{
+  "Galaxy Z Fold8": {
+    "price": [
+      {
+        "pricetext": "Od 102,45 €/mes. alebo 2 049,00 €"
+      }
+    ],
+    "why": [
+      {
+        "titletext": "Prečo si myslíme, že si tento telefón obľúbiš",
+        "introtext": "Tvoj dokonalý spoločník pre život plný kultúry, trendov a objavov, navrhnutý tak, aby inšpirácia prúdila, kamkoľvek sa vyberieš.",
+        "reasons": [
+          {
+            "reasonone": "Obrazovka stvorená pre obsah: živá a optimalizovaná na sledovanie a objavovanie",
+            "reasontwo": "Výkon kombinovaný s kompaktnými rozmermi: skvelá rovnováha výkonu a dizajnu",
+            "reasonthree": "Náš doteraz najľahší skladací model: odolný a spoľahlivý, aj po mnohých zloženiach a rozloženiach"
+          }
+        ]
+      }
+    ],
+    "keyfeatures": [
+      {
+        "title" : "Key Features",
+        "design": "Dizajn: unikátny, nový skladací tvar so 7,6-palcovým hlavným displejom",
+        "battery": "Batéria: Až 26 hodín prehrávania videa",
+        "processor": "",
+        "durability": "Odolnosť: Rám Armor Aluminum poskytuje zvýšenú ochranu",
+        "camera": "Fotoaparát: 50 Mpx ultraširokouhlý fotoaparát na vysokokvalitné zábery"
+      }
+    ],
+     "colors": [
+      {
+        "hex": "#3c5b8a",
+        "name": "Blue Shadow",
+        "sku": "SM-F766BDBGEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_1_MainImage.jpg",
+        "image1": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_2_Dimensions.jpg",
+        "image2": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_3_Colours.jpg",
+        "image3": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_4_FrontandBack.jpg",
+        "image4": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_5_ClosedFront.jpg",
+        "image5": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_6_ClosedBack.jpg",
+        "image6": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_7_Camera.jpg",
+        "image7": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_8_AllStates.jpg",
+        "image8": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_9_AllStatesOverlap.jpg"
+      }
+    ],
+    "storage": [
+      {
+        "optionLocalName": "256 GB",
+        "optionValue": "256"
+      },
+      {
+        "optionLocalName": "512 GB",
+        "optionValue": "512"
+      }
+    ],
+    "productLink": [
+      {
+        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7/buy/",
+        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7/"
+      }
+    ],
+     "productLinkText": [
+      {
+        "buynowText": "Buy Now",
+        "learnLink": "Learn More"
+      }
+    ]
+  },
+  "Galaxy Z Flip8": {
+     "price": [
+      {
+        "pricetext": "Od 66,45 €/mes. alebo 1 329,00 €"
+      }
+    ],
+    "why": [
+      {
+        "titletext": "Prečo si myslíme, že si tento telefón obľúbiš",
+        "introtext": "Navrhnuté pre tých, ktorí chcú telefón, ktorý ladí s ich štýlom. Štýlový, výrazný a pripravený vyraziť",
+        "reasons": [
+          {
+            "reasonone": "Kompaktný a vhodný do vrecka: dostatočne malý na to, aby si si ho mohol vziať kamkoľvek, bez kompromisov",
+            "reasontwo": "Výklopný displej stvorený na selfie: zachyť sa v tom najlepšom svetle, kedykoľvek si to situácia vyžaduje",
+            "reasonthree": "Prispôsob si ho podľa seba: široká škála farieb a doplnkov, ktoré ladia s tvojou osobnosťou"
+
+          }
+        ]
+      }
+    ],
+    "keyfeatures": [
+      {
+        "title" : "Key Features",
+        "design": "Dizajn: je to náš vôbec najľahší a najtenší Flip s hmotnosťou 180 gramov a hrúbkou 6,1 milimetra",
+        "battery": "Batéria: až 31 hodín prehrávania videa",
+        "processor": "Procesor: Výkonný procesor Exynos 2600 ",
+        "durability": "Odolnosť: Rám Armor Aluminum poskytuje zvýšenú ochranu",
+        "camera": ""
+      }
+    ],
+      "colors": [
+      {
+        "hex": "#212721",
+        "name": "Black",
+        "sku": "SM-F761BZKGEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_1_MainImage.jpg",
+        "image1": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_2_Dimensions.jpg",
+        "image2": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_3_Colours.jpg",
+        "image3": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_4_Open.jpg",
+        "image4": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_5_OpenHalf.jpg",
+        "image5": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_6_OpenandClosed.jpg",
+        "image6": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_7_AllStates.jpg",
+        "image7": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_8_Camera.jpg",
+        "image8": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_9_AllStates2.jpg"
+      }
+    ],
+    "storage": [
+      {
+        "optionLocalName": "128 GB",
+        "optionValue": "128"
+      },
+      {
+        "optionLocalName": "256 GB",
+        "optionValue": "256"
+      }
+    ],
+    "productLink": [
+      {
+        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7-fe/buy/",
+        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7-fe/"
+      }
+    ],
+     "productLinkText": [
+      {
+        "buynowText": "Buy Now",
+        "learnLink": "Learn More"
+      }
+    ]
+  },
+  "Galaxy Z Fold8 Ultra": {
+       "price": [
+      {
+        "pricetext": "Od 112,95 €/mes. alebo 2 259,00 €"
+      }
+    ],
+    "why": [
+      {
+        "titletext": "Prečo si myslíme, že si tento telefón obľúbiš",
+        "introtext": "Tvoj ultimátny nástroj produktivity, navrhnutý pre tých, ktorí vyžadujú to najlepšie a potrebujú telefón, ktorý drží krok s každou časťou ich dňa.",
+        "reasons": [
+          {
+            "reasonone": "Priestranná obrazovka: vykonávaj viac úloh naraz bez námahy v oknách vedľa seba",
+            "reasontwo": "Bezkonkurenčný výkon a batéria: najvýkonnejší skladací telefón s dlhou výdržou batérie",
+            "reasonthree": "Pro-Grade fotoaparát: vynikajúce fotky v každej situácii"
+          }
+        ]
+      }
+    ],
+    "keyfeatures": [
+      {
+        "title" : "Key Features",
+        "design": "Dizajn: Priestranný 8-palcový hlavný displej pre maximálnu produktivitu",
+        "battery": "Batéria: Až 27 hodín prehrávania videa",
+        "processor": "Výkon: Výkonný procesor Snapdragon 8 Elite Gen 5 for Galaxy",
+        "durability": "",
+        "camera": "Fotoaparát: 200 Mpx širokouhlý fotoaparát a podpora 8K videa"
+      }
+    ],
+     "colors": [
+      {
+        "hex": "#3c5b8a",
+        "name": "Violet shadow",
+        "sku": "SM-F966BDBBEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_1_MainImage.jpg",
+        "image1": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_2_Dimensions.jpg",
+        "image2": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_3_Colours.jpg",
+        "image3": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_4_FrontandBack.jpg",
+        "image4": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_5_Closed.jpg",
+        "image5": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_6_Open.jpg",
+        "image6": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_7_Camera.jpg",
+        "image7": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_8_SideView.jpg",
+        "image8": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_9_AllStates.jpg"
+      }
+    ],
+    "storage": [
+      {
+        "optionLocalName": "256 GB",
+        "optionValue": "256"
+      },
+      {
+        "optionLocalName": "512 GB",
+        "optionValue": "512"
+      },
+      {
+        "optionLocalName": "1 TB",
+        "optionValue": "1024"
+      }
+    ],
+    "productLink": [
+      {
+        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-fold7/buy/",
+        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-fold7/"
+      }
+    ],
+     "productLinkText": [
+      {
+        "buynowText": "Buy Now",
+        "learnLink": "Learn More"
+      }
+    ]
+  }
+}

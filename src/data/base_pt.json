@@ -1,0 +1,161 @@
+{
+    "welcomeTitle": "Precisa de ajuda para encontrar o dobrável certo?",
+    "welcomeText": "Responda a algumas perguntas para encontrar seu novo Foldable",
+    "startButtonText": "Encontrar o meu smartphone dobrável ",
+    "question1Title": "Como é que utiliza principalmente o seu telemóvel no dia a dia?",
+    "question1Choices": [
+        {
+            "option": "Trabalho, jogos e gestão de tarefas",
+            "id": "dailyuse",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Ver vídeos em streaming, navegar nas redes sociais e descobrir novos conteúdos",
+            "id": "leisure",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Tirar selfies e criar conteúdo ",
+            "id": "photography",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question2Title": "O que é mais importante no design do seu telemóvel?",
+    "question2Choices": [
+        {
+            "option": "Máximo espaço no ecrã para máxima produtividade",
+            "id": "bigscreen",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Um ecrã concebido para ver conteúdos e navegar",
+            "id": "browsing",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Um telemóvel compacto que cabe facilmente no meu bolso",
+            "id": "compact",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question3Title": "Que tipo de experiência de câmara é mais importante para si?",
+    "question3Choices": [
+        {
+            "option": "Uma câmara poderosa que tira fotografias de nível profissional em qualquer situação",
+            "id": "prograde",
+            "value": "2",
+             "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "Uma câmara fiável que capta momentos e memórias do dia a dia",
+            "id": "selfies",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "Uma câmara versátil e divertida para selfies, redes sociais e vídeo",
+            "id": "video",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question4Title": "Quão importante é a autonomia da bateria para si?",
+    "question4Choices": [
+        {
+            "option": "Preciso de um telemóvel que aguente uma utilização intensiva durante todo o dia",
+            "id": "heavy",
+            "value": "2",
+            "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "Utilizo o meu telemóvel regularmente, mas sem uma utilização muito exigente",
+            "id": "travelling",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "Prefiro um telemóvel mais compacto e posso carregá-lo sempre que necessário",
+            "id": "regular",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question5Title": "Qual das seguintes opções o descreve melhor? ",
+    "question5Choices": [
+        {
+            "option": "Sou uma pessoa prática – o meu telemóvel é uma ferramenta para trabalhar, ser produtivo e realizar várias tarefas em simultâneo",
+            "id": "practical",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Sou uma pessoa curiosa – o meu telemóvel mantém-me a par da cultura e das tendências",
+            "id": "curious",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Sou uma pessoa dinâmica – quero que o meu telemóvel reflita o meu estilo e a minha personalidade",
+            "id": "vibrant",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question6Title": "Qual das seguintes opções o descreve melhor?",
+    "question6Choices": [
+        {
+            "option": "I store lots of apps, downloads and files on my phone",
+            "id": "download",
+            "value": "2",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "My camera roll is full of photos and videos",
+            "id": "photos",
+            "value": "4",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I use a mix of local and cloud storage",
+            "id": "cloud",
+            "value": "6",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I don't tend to need a lot of storage on my phone",
+            "id": "noneed",
+            "value": "8",
+            "category": "",
+            "points": ""
+        }
+    ],
+    "resultsbuttontext": "Ver o resultado",
+    "loadingTitle": "Com base nas suas respostas, achamos que vai adorar ",
+    "bestmatch": "A melhor opção",
+    "nextquestiontext": "Próxima Pergunta"
+
+}

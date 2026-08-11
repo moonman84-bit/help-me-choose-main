@@ -1,0 +1,160 @@
+{
+    "welcomeTitle": "Need help finding the right foldable?",
+    "welcomeText": "Answer a few questions to find your new foldable",
+    "startButtonText": "Find my foldable ",
+    "question1Title": "Ako používaš svoj telefón počas dňa?",
+    "question1Choices": [
+        {
+            "option": "Práca, hranie hier a efektívne zvládanie úloh",
+            "id": "dailyuse",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Prehrávanie videí, surfovanie sociálnych sietí a objavovanie nového obsahu",
+            "id": "leisure",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Fotografovanie a tvorba obsahu ",
+            "id": "photography",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question2Title": "Čo je najdôležitejšie pri dizajne tvojho telefónu?",
+    "question2Choices": [
+        {
+            "option": "Maximálna obrazovka pre maximálnu produktivitu",
+            "id": "bigscreen",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Obrazovka určená na sledovanie a tvorbu obsahu",
+            "id": "browsing",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Kompaktný telefón, ktorý sa ľahko zmestí do vrecka",
+            "id": "compact",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question3Title": "Aký fotoaparát je pre teba najdôležitejší?",
+    "question3Choices": [
+        {
+            "option": "Výkonný fotoaparát, ktorý vytvára pro-Grade fotografie v každej situácii",
+            "id": "prograde",
+            "value": "2",
+             "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "Spoľahlivý fotoaparát, ktorý zachytáva každodenné okamihy a spomienky",
+            "id": "selfies",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "Flexibilný, zábavný fotoaparát na selfie, sociálne siete a videá",
+            "id": "video",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question4Title": "Aká dôležitá je pre teba výdrž batérie?",
+    "question4Choices": [
+        {
+            "option": "Potrebujem telefón, ktorý zvládne celodenné intenzívne používanie",
+            "id": "heavy",
+            "value": "2",
+            "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "Používam svoj telefón pravidelne, ale príliš ho nezaťažujem",
+            "id": "travelling",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "Preferujem menší telefón a nabijem ho, keď je to potrebné",
+            "id": "regular",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question5Title": "Čo ťa najlepšie vystihuje?",
+    "question5Choices": [
+        {
+            "option": "Som praktický človek – môj telefón je nástroj na prácu, produktivitu a multitasking",
+            "id": "practical",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Som zvedavý človek – môj telefón ma udržiava v spojení s kultúrou a trendmi",
+            "id": "curious",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Som človek plný energie – chcem, aby môj telefón odrážal môj štýl a osobnosť",
+            "id": "vibrant",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question6Title": "What best describes your storage needs?",
+    "question6Choices": [
+        {
+            "option": "I store lots of apps, downloads and files on my phone",
+            "id": "download",
+            "value": "2",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "My camera roll is full of photos and videos",
+            "id": "photos",
+            "value": "4",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I use a mix of local and cloud storage",
+            "id": "cloud",
+            "value": "6",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I don't tend to need a lot of storage on my phone",
+            "id": "noneed",
+            "value": "8",
+            "category": "",
+            "points": ""
+        }
+    ],
+    "resultsbuttontext": "See my result",
+    "loadingTitle": "Na základe tvojich odpovedí si myslíme, že sa ti bude páčiť",
+   "bestmatch": "Your best match",
+    "nextquestiontext": "Next question"
+}

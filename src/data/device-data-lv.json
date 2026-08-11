@@ -1,0 +1,211 @@
+{
+  "Galaxy Fold8": {
+    "price": [
+      {
+        "pricetext": "NO 84,13 €/mēnesī vai 2 019,00 €"
+      }
+    ],
+    "why": [
+      {
+        "titletext": "Kāpēc mēs domājam, ka tev patiks šis tālrunis",
+        "introtext": "Jūsu ideālais sabiedrotais dzīvei, kas pilna kultūras, tendenču un atklājumu, radīts, lai iedvesma plūstu, lai kurp tu dotos.",
+        "reasons": [
+          {
+            "reasonone": "Ekrāns, kas radīts saturam: spilgts un optimizēts ritināšanai, skatīšanai un atklāšanai",
+            "reasontwo": "Jauda satiekas ar kabatai piemērotu dizainu: lielisks veiktspējas līdzsvars un dizains, kas dodas līdzi visur, kurp dodies",
+            "reasonthree": "Mūsu līdz šim vieglākais salokāmais modelis: izturīgs un uzticams, locījumu pēc locījuma"
+          }
+        ]
+      }
+    ],
+    "keyfeatures": [
+      {
+        "title" : "Galvenās funkcijas",
+        "design": "Dizains: unikāla, jauna salokāma forma ar 7.6-colu galveno ekrānu",
+        "battery": "Akumulators: līdz 26 stundām video atskaņošanas",
+        "processor": "",
+        "durability": "Izturīgums: Armor Aluminum rāmis nodrošina uzlabotu aizsardzību",
+        "camera": "Kamera: 50 MP īpaši platā leņķa kamera augstas kvalitātes fotoattēliem"
+      }
+    ],
+    "colors": [
+      {
+        "hex": "#3c5b8a",
+        "name": "Blue Shadow",
+        "sku": "SM-F766BDBGEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_1_MainImage.jpg",
+        "image1": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_2_Dimensions.jpg",
+        "image2": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_3_Colours.jpg",
+        "image3": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_4_FrontandBack.jpg",
+        "image4": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_5_ClosedFront.jpg",
+        "image5": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_6_ClosedBack.jpg",
+        "image6": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_7_Camera.jpg",
+        "image7": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_8_AllStates.jpg",
+        "image8": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_9_AllStatesOverlap.jpg"
+      }
+    ],
+    "storage": [
+      {
+        "optionLocalName": "256 GB",
+        "optionValue": "256"
+      },
+      {
+        "optionLocalName": "512 GB",
+        "optionValue": "512"
+      }
+    ],
+    "productLink": [
+      {
+        "buyLink": "https://www.samsung.com/lv/smartphones/galaxy-fold8/buy/",
+        "learnLink": "https://www.samsung.com/lv/smartphones/galaxy-fold8/"
+      }
+    ],
+     "productLinkText": [
+      {
+        "buynowText": "Pirkt tagad",
+        "learnLink": "Uzzināt vairāk"
+      }
+    ]
+  },
+  "Galaxy Flip8": {
+     "price": [
+      {
+        "pricetext": "NO 54,54 €/mēnesī vai 1 309,00 €"
+      }
+    ],
+    "why": [
+      {
+        "titletext": "Kāpēc mēs domājam, ka tev patiks šis tālrunis",
+        "introtext": "Radīts tiem, kuri vēlas tālruni, kas atbilst viņu stilam. Stilīgs, izteiksmīgs un gatavs doties, lai kurp dzīve tevi arī neaizvestu.",
+        "reasons": [
+          {
+            "reasonone": "Kompakts un ērti ieliekams kabatā: pietiekami mazs, lai paņemtu līdzi visur, nezaudējot stilu",
+            "reasontwo": "Atlokāms ekrāns, kas paredzēts pašbildēm: iemūžiniet sevi no labākās puses, kad vien pienāk īstais brīdis",
+            "reasonthree": "Padariet to par savu: krāsu un aksesuāru klāsts, kas atbilst jūsu personībai"
+
+          }
+        ]
+      }
+    ],
+    "keyfeatures": [
+      {
+        "title" : "Galvenās funkcijas",
+        "design": "Dizains: mūsu līdz šim vieglākais un plānākais Flip modelis — 180 grami un 6.1 milimetri.",
+        "battery": "Akumulators: līdz 31 stundai video atskaņošanas ",
+        "processor": "Procesors: jaudīgs Exynos 2600 procesors ",
+        "durability": "Izturīgums: Armor Aluminum rāmis nodrošina uzlabotu aizsardzību",
+        "camera": ""
+      }
+    ],
+    "colors": [
+      {
+        "hex": "#212721",
+        "name": "Black",
+        "sku": "SM-F761BZKGEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_1_MainImage.jpg",
+        "image1": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_2_Dimensions.jpg",
+        "image2": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_3_Colours.jpg",
+        "image3": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_4_Open.jpg",
+        "image4": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_5_OpenHalf.jpg",
+        "image5": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_6_OpenandClosed.jpg",
+        "image6": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_7_AllStates.jpg",
+        "image7": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_8_Camera.jpg",
+        "image8": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_9_AllStates2.jpg"
+      }
+    ],
+    "storage": [
+      {
+        "optionLocalName": "128 GB",
+        "optionValue": "128"
+      },
+      {
+        "optionLocalName": "256 GB",
+        "optionValue": "256"
+      }
+    ],
+    "productLink": [
+      {
+        "buyLink": "https://www.samsung.com/lv/smartphones/galaxy-flip8/buy/",
+        "learnLink": "https://www.samsung.com/lv/smartphones/galaxy-flip8/"
+      }
+    ],
+     "productLinkText": [
+      {
+        "buynowText": "Pirkt tagad",
+        "learnLink": "Uzzināt vairāk"
+      }
+    ]
+  },
+  "Galaxy Fold8 Ultra": {
+       "price": [
+      {
+        "pricetext": "NO 92,46 €/mēnesī vai 2 219,00 €"
+      }
+    ],
+    "why": [
+      {
+        "titletext": "Kāpēc mēs domājam, ka tev patiks šis tālrunis",
+        "introtext": "Tavs izcilais produktivitātes dzinējspēks, radīts tiem, kas pieprasa labāko un kam nepieciešams tālrunis, kas spēj tikt līdzi dienas ritmam.",
+        "reasons": [
+          {
+            "reasonone": "Plašs ekrāns: viegli veiciet vairākus uzdevumus ar blakus novietotiem logiem",
+            "reasontwo": "Nepārspējama jauda un akumulators: visjaudīgākais salokāmais tālrunis ar ilgu akumulatora darbības laiku",
+            "reasonthree": "Pro-grade kamera: izcilas fotogrāfijas jebkurā situācijā"
+          }
+        ]
+      }
+    ],
+    "keyfeatures": [
+      {
+        "title" : "Galvenās funkcijas",
+        "design": "Dizains: Plašs 8-colu galvenais ekrāns maksimālai produktivitātei",
+        "battery": "Akumulators: Līdz 27 stundām video atskaņošanas",
+        "processor": "Veiktspēja: Jaudīgs Snapdragon 8 Elite Gen 5 for Galaxy procesors",
+        "durability": "",
+        "camera": "Kamera: 200 MP platleņķa kamera un 8K video iespēja"
+      }
+    ],
+     "colors": [
+      {
+        "hex": "#3c5b8a",
+        "name": "Violet shadow",
+        "sku": "SM-F966BDBBEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_1_MainImage.jpg",
+        "image1": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_2_Dimensions.jpg",
+        "image2": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_3_Colours.jpg",
+        "image3": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_4_FrontandBack.jpg",
+        "image4": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_5_Closed.jpg",
+        "image5": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_6_Open.jpg",
+        "image6": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_7_Camera.jpg",
+        "image7": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_8_SideView.jpg",
+        "image8": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_9_AllStates.jpg"
+      }
+    ],
+    "storage": [
+      {
+        "optionLocalName": "256 GB",
+        "optionValue": "256"
+      },
+      {
+        "optionLocalName": "512 GB",
+        "optionValue": "512"
+      },
+      {
+        "optionLocalName": "1 TB",
+        "optionValue": "1024"
+      }
+    ],
+    "productLink": [
+      {
+        "buyLink": "https://www.samsung.com/lv/smartphones/galaxy-fold8-ultra/buy/",
+        "learnLink": "https://www.samsung.com/lv/smartphones/galaxy-z-fold8-ultra/"
+      }
+    ],
+     "productLinkText": [
+      {
+        "buynowText": "Pirkt tagad",
+        "learnLink": "Uzzināt vairāk"
+      }
+    ]
+  }
+}

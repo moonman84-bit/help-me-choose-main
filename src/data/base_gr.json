@@ -1,0 +1,160 @@
+{
+    "welcomeTitle": "Need help finding the right foldable?",
+    "welcomeText": "Answer a few questions to find your new foldable",
+    "startButtonText": "Find my foldable ",
+    "question1Title": "Πώς χρησιμοποιείτε κυρίως το τηλέφωνό σας κάθε μέρα;",
+    "question1Choices": [
+        {
+            "option": "Εργασία, παιχνίδια και διεκπεραίωση εργασιών",
+            "id": "dailyuse",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Streaming βίντεο, περιήγηση στα μέσα κοινωνικής δικτύωσης και ανακάλυψη νέου περιεχομένου",
+            "id": "leisure",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Λήψη σέλφι και δημιουργία περιεχομένου ",
+            "id": "photography",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question2Title": "Τι είναι το πιο σημαντικό στον σχεδιασμό του τηλεφώνου σας;",
+    "question2Choices": [
+        {
+            "option": "Μέγιστος χώρος οθόνης για μέγιστη παραγωγικότητα",
+            "id": "bigscreen",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Μια οθόνη σχεδιασμένη για παρακολούθηση και περιήγηση περιεχομένου",
+            "id": "browsing",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Ένα τηλέφωνο μικρού μεγέθους που χωράει εύκολα στην τσέπη μου",
+            "id": "compact",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question3Title": "Τι είδους εμπειρία κάμερας έχει τη μεγαλύτερη σημασία για εσάς;",
+    "question3Choices": [
+        {
+            "option": "Μια πανίσχυρη κάμερα Pro-Grade που τραβάει φωτογραφίες επαγγελματικού επιπέδου σε κάθε περίσταση",
+            "id": "prograde",
+            "value": "2",
+             "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "Μια αξιόπιστη κάμερα που αποτυπώνει καθημερινές στιγμές και αναμνήσεις",
+            "id": "selfies",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "Μια ευέλικτη, διασκεδαστική κάμερα για σέλφι, μέσα κοινωνικής δικτύωσης και βίντεο",
+            "id": "video",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question4Title": "Πόσο σημαντική είναι για εσάς η διάρκεια της μπαταρίας;",
+    "question4Choices": [
+        {
+            "option": "Χρειάζομαι ένα τηλέφωνο που να αντέχει εντατική χρήση όλη την ημέρα",
+            "id": "heavy",
+            "value": "2",
+            "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "Χρησιμοποιώ το τηλέφωνό μου τακτικά, αλλά δεν το πιέζω πολύ",
+            "id": "travelling",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "Προτιμώ ένα μικρότερο κινητό και να μπορώ να το φορτίζω όταν χρειάζεται",
+            "id": "regular",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question5Title": "Ποιο σας περιγράφει καλύτερα;",
+    "question5Choices": [
+        {
+            "option": "Είμαι πρακτικός άνθρωπος - το τηλέφωνό μου είναι εργαλείο για τη δουλειά, την παραγωγικότητα και το multitasking",
+            "id": "practical",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Είμαι περίεργος άνθρωπος - το τηλέφωνό μου με κρατά συνδεδεμένο με την κουλτούρα και τις τάσεις",
+            "id": "curious",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Είμαι άνθρωπος γεμάτος ζωντάνια - θέλω το τηλέφωνό μου να αντικατοπτρίζει το στυλ και την προσωπικότητά μου",
+            "id": "vibrant",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question6Title": "What best describes your storage needs?",
+    "question6Choices": [
+        {
+            "option": "I store lots of apps, downloads and files on my phone",
+            "id": "download",
+            "value": "2",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "My camera roll is full of photos and videos",
+            "id": "photos",
+            "value": "4",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I use a mix of local and cloud storage",
+            "id": "cloud",
+            "value": "6",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I don't tend to need a lot of storage on my phone",
+            "id": "noneed",
+            "value": "8",
+            "category": "",
+            "points": ""
+        }
+    ],
+    "resultsbuttontext": "Snapdragon",
+    "loadingTitle": "Με βάση τις απαντήσεις σας, πιστεύουμε ότι θα λατρέψετε",
+ "bestmatch": "Your best match",
+    "nextquestiontext": "Next question"
+} 

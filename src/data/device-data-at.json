@@ -1,0 +1,214 @@
+{
+  "Galaxy Z Fold8": {
+    "price": [
+      {
+        "pricetext": "Ab 1.999,00 €"
+      }
+    ],
+    "why": [
+      {
+        "titletext": "Warum wir glauben, dass dies das ideale Smartphone für dich ist",
+        "introtext": "Dein idealer Begleiter für ein Leben voller Trends, Kultur und Entdeckungen, der dich überall und jederzeit aufs Neue inspiriert.",
+        "reasons": [
+          {
+            "reasonone": "Ein für Inhalte optimiertes Display: Brillant und ideal fürs Scrollen, Streamen und Entdecken",
+            "reasontwo": "Leistung trifft Handlichkeit: Optimale Balance aus starker Performance und kompaktem Design",
+            "reasonthree": "Unser bisher leichtestes Foldable: Langlebig und zuverlässig, bei jedem Auf- und Zuklappen"
+          }
+        ]
+      }
+    ],
+    "keyfeatures": [
+      {
+        "title" : "Spezifikationen",
+        "design": "Design: Neuer faltbarer Formfaktor mit 7,6 Zoll großem Hauptdisplay",
+        "battery": "Akku: Bis zu 26 Stunden Videowiedergabe",
+        "processor": "",
+        "durability": "Robustheit: Rahmen aus Armor Aluminum für viel Schutz",
+        "camera": "Kamera: Ultra-Weitwinkel-Kamera mit 50 MP für Aufnahmen, die bgeistern"
+      }
+    ],
+    "colors": [
+      {
+        "hex": "#3c5b8a",
+        "name": "Blue Shadow",
+        "sku": "SM-F766BDBGEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-blue-360x360.webp",
+         "image1": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-blue-360x360.webp",
+         "image2": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-blue-360x360.webp",
+         "image3": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-blue-360x360.webp",
+         "image4": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-blue-360x360.webp",
+         "image5": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-blue-360x360.webp",
+         "image6": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-blue-360x360.webp",
+         "image7": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-blue-360x360.webp",
+         "image8": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-blue-360x360.webp",
+         "image9": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-blue-360x360.webp"
+          }
+    ],
+    "storage": [
+      {
+        "optionLocalName": "256 GB",
+        "optionValue": "256"
+      },
+      {
+        "optionLocalName": "512 GB",
+        "optionValue": "512"
+      }
+    ],
+    "productLink": [
+      {
+        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7/buy/",
+        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7/"
+      }
+    ],
+     "productLinkText": [
+      {
+        "buynowText": "Jetzt kaufen",
+        "learnLink": "Mehr erfahren"
+      }
+    ]
+  },
+  "Galaxy Z Flip8": {
+     "price": [
+      {
+        "pricetext": "Ab 1.299,00 €"
+      }
+    ],
+    "why": [
+      {
+        "titletext": "Warum wir glauben, dass dies das ideale Smartphone für dich ist",
+        "introtext": "Das Smartphone für alle, die ihren Style zeigen wollen: immer dabei, ausdrucksstark und bereit für alles, was das Leben bringt.",
+        "reasons": [
+          {
+            "reasonone": "Kompakt und handlich: Klein genug für fast jede Tasche, aber ohne Kompromisse beim Style ",
+            "reasontwo": "Ein Flip-Display, das ideal für Selfies ist: Zeig dich von deiner besten Seite, in jedem Moment und an jedem Ort",
+            "reasonthree": "Unterstreiche deine Persönlichkeit: Passe es mit einer großen Auswahl an Farben und Zubehör ganz an deinen Style an"
+
+          }
+        ]
+      }
+    ],
+    "keyfeatures": [
+      {
+        "title" : "Spezifikationen",
+        "design": "Design: Unser bisher leichtestes und dünnstes Galaxy Flip – mit nur 180 g Gewicht und 6,1 mm Tiefe",
+        "battery": "Akku: Bis zu 31 Stunden Videowiedergabe",
+        "processor": "Prozessor: Leistungsstarker Exynos 2600 Prozessor",
+        "durability": "Robustheit: Widerstandsfähiger Rahmen aus Armor Aluminium",
+        "camera": ""
+      }
+    ],
+    "colors": [
+      {
+        "hex": "#212721",
+        "name": "Black",
+        "sku": "SM-F761BZKGEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flipr-black-360x360.webp",
+         "image1": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-blue-360x360.webp",
+         "image2": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-blue-360x360.webp",
+         "image3": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-blue-360x360.webp",
+         "image4": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-blue-360x360.webp",
+         "image5": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-blue-360x360.webp",
+         "image6": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-blue-360x360.webp",
+         "image7": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-blue-360x360.webp",
+         "image8": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-blue-360x360.webp",
+         "image9": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-blue-360x360.webp"
+      }
+    ],
+    "storage": [
+      {
+        "optionLocalName": "128 GB",
+        "optionValue": "128"
+      },
+      {
+        "optionLocalName": "256 GB",
+        "optionValue": "256"
+      }
+    ],
+    "productLink": [
+      {
+        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7-fe/buy/",
+        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7-fe/"
+      }
+    ],
+     "productLinkText": [
+      {
+        "buynowText": "Jetzt kaufen",
+        "learnLink": "Mehr erfahren"
+      }
+    ]
+  },
+  "Galaxy Z Fold8 Ultra": {
+       "price": [
+      {
+        "pricetext": "Ab 2.199,00 €"
+      }
+    ],
+    "why": [
+      {
+        "titletext": "Warum wir glauben, dass dies das ideale Smartphone für dich ist",
+        "introtext": "Dein Kraftpaket für mehr Produktivität, entwickelt für alle, die das Beste erwarten und ein Smartphone brauchen, das mit jedem Moment ihres Tages Schritt hält. ",
+        "reasons": [
+          {
+            "reasonone": "Ein großzügiges Display: Nahtloses Multitasking mit zwei Fenstern nebeneinander",
+            "reasontwo": "Starke Power und Akkulaufzeit: Unser bisher leistungsstärkstes Foldable mit ausdauerndem Akku ",
+            "reasonthree": "Eine Kamera für höchste Ansprüche: Brillante und beeindruckende Aufnahmen jederzeit und überall"
+          }
+        ]
+      }
+    ],
+    "keyfeatures": [
+      {
+        "title" : "Spezifikationen",
+        "design": "Design: Großes 8-Zoll-Hauptdisplay für optimale Produktivität ",
+        "battery": "Akku: Bis zu 27 Stunden Videowiedergabe ",
+        "processor": "Leistung: Leistungsstarker Snapdragon 8 Elite Gen 5 für Galaxy Prozessor",
+        "durability": "",
+        "camera": "Kamera: 200-MP-Weitwinkelkamera, die Videos in 8K aufnehmen kann"
+      }
+    ],
+    "colors": [
+      {
+        "hex": "#3c5b8a",
+        "name": "Violet shadow",
+        "sku": "SM-F966BDBBEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/fold-blue-360x360.webp",
+        "image1": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-blue-360x360.webp",
+         "image2": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-blue-360x360.webp",
+         "image3": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-blue-360x360.webp",
+         "image4": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-blue-360x360.webp",
+         "image5": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-blue-360x360.webp",
+         "image6": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-blue-360x360.webp",
+         "image7": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-blue-360x360.webp",
+         "image8": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-blue-360x360.webp",
+         "image9": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-blue-360x360.webp"
+      }
+    ],
+    "storage": [
+      {
+        "optionLocalName": "256 GB",
+        "optionValue": "256"
+      },
+      {
+        "optionLocalName": "512 GB",
+        "optionValue": "512"
+      },
+      {
+        "optionLocalName": "1 TB",
+        "optionValue": "1024"
+      }
+    ],
+    "productLink": [
+      {
+        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-fold7/buy/",
+        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-fold7/"
+      }
+    ],
+     "productLinkText": [
+      {
+        "buynowText": "Jetzt kaufen",
+        "learnLink": "Mehr erfahren"
+      }
+    ]
+  }
+}

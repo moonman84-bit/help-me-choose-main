@@ -1,0 +1,162 @@
+{
+    "welcomeTitle": "Besoin d'aide pour trouver votre prochain Galaxy Z ?",
+    "welcomeText": "Répondez à quelques questions pour trouver votre prochain Galaxy Z",
+    "startButtonText": "Trouver mon Galaxy",
+    "question1Title": "Comment utilisez-vous principalement votre téléphone au quotidien ?",
+    "question1Choices": [
+        {
+            "option": "Travailler, jouer et accomplir des tâches",
+            "id": "dailyuse",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Regarder des vidéos en streaming, naviguer sur les réseaux sociaux et découvrir de nouveaux contenus",
+            "id": "leisure",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Prendre des selfies et créer du contenu",
+            "id": "photography",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question2Title": "Qu’est-ce qui compte le plus dans le design de votre téléphone ?",
+    "question2Choices": [
+        {
+            "option": "Espace d’écran maximal pour une productivité maximale",
+            "id": "bigscreen",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Un écran conçu pour regarder et parcourir du contenu",
+            "id": "browsing",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Un téléphone compact qui se glisse facilement dans ma poche",
+            "id": "compact",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question3Title": "Quel type d’expérience de capteur compte le plus pour vous ?",
+    "question3Choices": [
+        {
+            "option": "Un capteur puissant qui capture des photos pro-grade en toute situation",
+            "id": "prograde",
+            "value": "2",
+             "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "Un capteur fiable qui capture vos moments du quotidien et vos souvenirs",
+            "id": "selfies",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "Un capteur polyvalent et ludique pour les selfies, les réseaux sociaux et la vidéo",
+            "id": "video",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question4Title": "Quelle importance accordez-vous à l’autonomie de la batterie ?",
+    "question4Choices": [
+        {
+            "option": "J’ai besoin d’un smartphone capable de supporter une utilisation intensive toute la journée",
+            "id": "heavy",
+            "value": "2",
+            "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "J’utilise mon téléphone régulièrement, sans le solliciter excessivement",
+            "id": "travelling",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "Je préfère un smartphone plus compact et je peux le recharger si besoin",
+            "id": "regular",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question5Title": "Quel profil vous correspond le mieux ?",
+    "question5Choices": [
+        {
+            "option": "Je suis pragmatique : mon téléphone est un outil pour le travail, de productivité et multitâche",
+            "id": "practical",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Je suis quelqu’un de curieux : mon téléphone me permet de rester connecté à la culture et aux tendances",
+            "id": "curious",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Je suis une personne dynamique : je veux que mon téléphone reflète mon style et ma personnalité",
+            "id": "vibrant",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question6Title": "What best describes your storage needs?",
+    "question6Choices": [
+        {
+            "option": "I store lots of apps, downloads and files on my phone",
+            "id": "download",
+            "value": "2",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "My camera roll is full of photos and videos",
+            "id": "photos",
+            "value": "4",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I use a mix of local and cloud storage",
+            "id": "cloud",
+            "value": "6",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I don't tend to need a lot of storage on my phone",
+            "id": "noneed",
+            "value": "8",
+            "category": "",
+            "points": ""
+        }
+    ],
+    "resultsbuttontext": "Voir les résultats",
+    "loadingTitle": "D’après vos réponses, nous pensons que vous allez adorer ",
+    "bestmatch": "Votre Galaxy Z",
+    "nextquestiontext": "Prochaine question"
+
+
+}

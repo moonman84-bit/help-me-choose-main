@@ -1,0 +1,160 @@
+{
+    "welcomeTitle": "¿Necesitas ayuda para encontrar tu modelo perfecto?",
+    "welcomeText": "Responde unas sencillas preguntas para encontrar el plegable más adecuado para ti.",
+    "startButtonText": "Empezar",
+    "question1Title": "¿Para qué usas tu móvil a diario?",
+    "question1Choices": [
+        {
+            "option": "Trabajar, jugar y completar tareas",
+            "id": "dailyuse",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Ver vídeos en streaming, navegar por las redes sociales y descubrir contenido nuevo",
+            "id": "leisure",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Hacer selfies y crear contenido",
+            "id": "photography",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question2Title": "¿Qué es lo que más te importa en el diseño de tu móvil?",
+    "question2Choices": [
+        {
+            "option": "Máximo espacio de pantalla para la máxima productividad",
+            "id": "bigscreen",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Una pantalla diseñada para ver y navegar por contenidos",
+            "id": "browsing",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Un móvil compacto que cabe fácilmente en mi bolsillo",
+            "id": "compact",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question3Title": "¿Qué tipo de experiencia de cámara te importa más?",
+    "question3Choices": [
+        {
+            "option": "Una cámara potente que capture fotos pro-grade en cualquier situación",
+            "id": "prograde",
+            "value": "2",
+             "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "Una cámara fiable que capture momentos y recuerdos cotidianos",
+            "id": "selfies",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "Una cámara flexible y divertida para selfies, redes sociales y vídeo",
+            "id": "video",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question4Title": "¿Qué importancia tiene para ti la autonomía de la batería?",
+    "question4Choices": [
+        {
+            "option": "Necesito un móvil que aguante un uso intensivo todo el día",
+            "id": "heavy",
+            "value": "2",
+            "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "Uso mi móvil habitualmente, pero sin exigirle demasiado",
+            "id": "travelling",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "Prefiero un móvil más pequeño y puedo cargarlo cuando haga falta",
+            "id": "regular",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question5Title": "¿Cuál te describe mejor?",
+    "question5Choices": [
+        {
+            "option": "Soy una persona práctica: mi móvil es una herramienta para el trabajo, la productividad y la multitarea",
+            "id": "practical",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Soy una persona curiosa: mi móvil me mantiene conectado a la cultura y las tendencias",
+            "id": "curious",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Soy una persona enérgica: quiero que mi móvil refleje mi estilo y mi personalidad",
+            "id": "vibrant",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question6Title": "What best describes your storage needs?",
+    "question6Choices": [
+        {
+            "option": "I store lots of apps, downloads and files on my phone",
+            "id": "download",
+            "value": "2",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "My camera roll is full of photos and videos",
+            "id": "photos",
+            "value": "4",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I use a mix of local and cloud storage",
+            "id": "cloud",
+            "value": "6",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I don't tend to need a lot of storage on my phone",
+            "id": "noneed",
+            "value": "8",
+            "category": "",
+            "points": ""
+        }
+    ],
+    "resultsbuttontext": "Ver mi resultado",
+    "loadingTitle": "Basándonos en tus respuestas, creemos que te encantará",
+    "bestmatch": "Tu mejor opción",
+    "nextquestiontext": "Siguiente pregunta"
+}

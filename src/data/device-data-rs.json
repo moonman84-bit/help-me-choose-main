@@ -1,0 +1,211 @@
+{
+  "Galaxy Z Fold8": {
+    "price": [
+      {
+        "pricetext": ""
+      }
+    ],
+    "why": [
+      {
+        "titletext": "Zašto mislimo da će ti se dopasti ovaj telefon",
+        "introtext": "Vaš savršen pratilac za život pun kulture, trendova i otkrića, napravljen da inspiracija teče gde god da kreneš.",
+        "reasons": [
+          {
+            "reasonone": "Ekran stvoren za sadržaj: živopisan i optimizovan za skrolovanje, gledanje i otkrivanje",
+            "reasontwo": "Snaga susreće prenosivost: odličan balans performansi i dizajn koji te prati svuda",
+            "reasonthree": "Naš najlakši sklopivi uređaj do sada: izdržljiv i pouzdan, prilikom svakog preklopa"
+          }
+        ]
+      }
+    ],
+    "keyfeatures": [
+      {
+        "title" : "Ključne funkcije",
+        "design": "Dizajn: jedinstven, nov sklopivi oblik sa glavnim ekranom od 7.6 inch",
+        "battery": "Baterija: Do 26 sati reprodukcije video zapisa",
+        "processor": "",
+        "durability": "Izdržljivost: Okvir Armor Aluminum pruža poboljšanu zaštitu",
+        "camera": "Kamera: 50 MP ultraširokougaona kamera za snimke visokog kvaliteta"
+      }
+    ],
+   "colors": [
+      {
+        "hex": "#3c5b8a",
+        "name": "Blue Shadow",
+        "sku": "SM-F766BDBGEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_1_MainImage.jpg",
+        "image1": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_2_Dimensions.jpg",
+        "image2": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_3_Colours.jpg",
+        "image3": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_4_FrontandBack.jpg",
+        "image4": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_5_ClosedFront.jpg",
+        "image5": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_6_ClosedBack.jpg",
+        "image6": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_7_Camera.jpg",
+        "image7": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_8_AllStates.jpg",
+        "image8": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_9_AllStatesOverlap.jpg"
+      }
+    ],
+    "storage": [
+      {
+        "optionLocalName": "256 GB",
+        "optionValue": "256"
+      },
+      {
+        "optionLocalName": "512 GB",
+        "optionValue": "512"
+      }
+    ],
+    "productLink": [
+      {
+        "buyLink": "https://www.samsung.com/rs/smartphones/galaxy-z-fold8/buy/",
+        "learnLink": "https://www.samsung.com/rs/smartphones/galaxy-z-fold8/"
+      }
+    ],
+     "productLinkText": [
+      {
+        "buynowText": "Kupi odmah",
+        "learnLink": "Saznaj više"
+      }
+    ]
+  },
+  "Galaxy Z Flip8": {
+     "price": [
+      {
+        "pricetext": ""
+      }
+    ],
+    "why": [
+      {
+        "titletext": "Zašto mislimo da će ti se dopasti ovaj telefon",
+        "introtext": "Dizajnirano za one koji žele telefon koji se uklapa u njihov stil. Moderan, izražajan i spreman da krene kuda god te život povede.",
+        "reasons": [
+          {
+            "reasonone": "Kompaktan i praktičan za džep: dovoljno mali da ide svuda, bez kompromisa po pitanju stila",
+            "reasontwo": "Sklopivi ekran napravljen za selfije: zabeležite sebe u najboljem izdanju, kada god trenutak to zahteva",
+            "reasonthree": "Učinite ga svojim: paleta boja i dodataka koji odgovaraju vašoj ličnosti"
+
+          }
+        ]
+      }
+    ],
+    "keyfeatures": [
+      {
+        "title" : "Ključne funkcije",
+        "design": "Dizajn: naš najlakši i najtanji Flip do sada, sa 180 grama i 6.1 milimetar",
+        "battery": "Baterija: do 31 sata reprodukcije video snimaka ",
+        "processor": "Procesor: Snažan Exynos 2600 procesor ",
+        "durability": "Izdržljivost: Okvir Armor Aluminum pruža poboljšanu zaštitu",
+        "camera": ""
+      }
+    ],
+    "colors": [
+      {
+        "hex": "#212721",
+        "name": "Black",
+        "sku": "SM-F761BZKGEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_1_MainImage.jpg",
+        "image1": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_2_Dimensions.jpg",
+        "image2": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_3_Colours.jpg",
+        "image3": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_4_Open.jpg",
+        "image4": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_5_OpenHalf.jpg",
+        "image5": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_6_OpenandClosed.jpg",
+        "image6": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_7_AllStates.jpg",
+        "image7": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_8_Camera.jpg",
+        "image8": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_9_AllStates2.jpg"
+      }
+    ],
+    "storage": [
+      {
+        "optionLocalName": "128 GB",
+        "optionValue": "128"
+      },
+      {
+        "optionLocalName": "256 GB",
+        "optionValue": "256"
+      }
+    ],
+    "productLink": [
+      {
+        "buyLink": "https://www.samsung.com/rs/smartphones/galaxy-z-flip8/buy/",
+        "learnLink": "https://www.samsung.com/rs/smartphones/galaxy-z-flip8/"
+      }
+    ],
+     "productLinkText": [
+      {
+        "buynowText": "Kupi odmah",
+        "learnLink": "Saznaj više"
+      }
+    ]
+  },
+  "Galaxy Z Fold8 Ultra": {
+       "price": [
+      {
+        "pricetext": ""
+      }
+    ],
+    "why": [
+      {
+        "titletext": "Zašto mislimo da će ti se dopasti ovaj telefon",
+        "introtext": "Vaš vrhunski saveznik za produktivnost, dizajniran za one koji zahtevaju najbolje i kojima je potreban telefon koji prati svaki deo njihovog dana.",
+        "reasons": [
+          {
+            "reasonone": "Prostran ekran: obavljajte više zadataka bez napora uz prozore jedan pored drugog",
+            "reasontwo": "Nenadmašna snaga i baterija: najmoćniji sklopivi uređaj sa dugotrajnom baterijom",
+            "reasonthree": "Pro-grade kamera: vrhunske fotografije u svakoj situaciji"
+          }
+        ]
+      }
+    ],
+    "keyfeatures": [
+      {
+        "title" : "Ključne funkcije",
+        "design": "Dizajn: Prostran glavni ekran od 8 inch za maksimalnu produktivnost",
+        "battery": "Baterija: Do 27 sati reprodukcije video snimaka",
+        "processor": "Performanse: Moćan Snapdragon 8 Elite Gen 5 za Galaxy procesor",
+        "durability": "",
+        "camera": "Kamera: Širokougaona kamera od 200 MP i mogućnost 8K video snimanja"
+      }
+    ],
+    "colors": [
+      {
+        "hex": "#3c5b8a",
+        "name": "Violet shadow",
+        "sku": "SM-F966BDBBEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_1_MainImage.jpg",
+        "image1": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_2_Dimensions.jpg",
+        "image2": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_3_Colours.jpg",
+        "image3": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_4_FrontandBack.jpg",
+        "image4": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_5_Closed.jpg",
+        "image5": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_6_Open.jpg",
+        "image6": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_7_Camera.jpg",
+        "image7": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_8_SideView.jpg",
+        "image8": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_9_AllStates.jpg"
+      }
+    ],
+    "storage": [
+      {
+        "optionLocalName": "256 GB",
+        "optionValue": "256"
+      },
+      {
+        "optionLocalName": "512 GB",
+        "optionValue": "512"
+      },
+      {
+        "optionLocalName": "1 TB",
+        "optionValue": "1024"
+      }
+    ],
+    "productLink": [
+      {
+        "buyLink": "https://www.samsung.com/rs/smartphones/galaxy-z-fold8-ultra/buy/",
+        "learnLink": "https://www.samsung.com/rs/smartphones/galaxy-z-fold8-ultra/"
+      }
+    ],
+     "productLinkText": [
+      {
+        "buynowText": "Kupi odmah",
+        "learnLink": "Saznaj više"
+      }
+    ]
+  }
+}

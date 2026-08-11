@@ -1,0 +1,160 @@
+{
+    "welcomeTitle": "Vajadzīga palīdzība, lai atrastu piemērotu Foldable?",
+    "welcomeText": "Atbildi uz dažiem jautājumiem, lai atrastu savu jauno Foldable",
+    "startButtonText": "Atrast manu Foldable",
+    "question1Title": "Kā tu ikdienā galvenokārt izmanto savu tālruni?",
+    "question1Choices": [
+        {
+            "option": "Darbs, spēlēšana un darbu paveikšana",
+            "id": "dailyuse",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Video straumēšana, sociālo tīklu pārlūkošana un jauna satura atklāšana",
+            "id": "leisure",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "TPašbilžu uzņemšana un satura veidošana",
+            "id": "photography",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question2Title": "Kas ir vissvarīgākais tava tālruņa dizainā?",
+    "question2Choices": [
+        {
+            "option": "Maksimāla ekrāna platība maksimālai produktivitātei",
+            "id": "bigscreen",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Ekrāns, kas paredzēts satura skatīšanai un pārlūkošanai",
+            "id": "browsing",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Kompakts tālrunis, kas viegli ieslīd manā kabatā",
+            "id": "compact",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question3Title": "Kāda kameras pieredze tev ir vissvarīgākā?",
+    "question3Choices": [
+        {
+            "option": "Jaudīga kamera, kas uzņem pro-grade fotogrāfijas jebkurā situācijā",
+            "id": "prograde",
+            "value": "2",
+             "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "Uzticama kamera, kas iemūžina ikdienas mirkļus un atmiņas",
+            "id": "selfies",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "Daudzpusīga, aizraujoša kamera pašbildēm, sociālajiem tīkliem un video",
+            "id": "video",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question4Title": "Cik svarīgs tev ir akumulatora darbības laiks?",
+    "question4Choices": [
+        {
+            "option": "Man ir nepieciešams tālrunis, kas spēj izturēt intensīvu lietošanu visas dienas garumā",
+            "id": "heavy",
+            "value": "2",
+            "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "Es regulāri lietoju savu tālruni, bet nenoslogoju to pārāk stipri",
+            "id": "travelling",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "Es dodu priekšroku mazākam tālrunim un varu to uzlādēt, kad nepieciešams",
+            "id": "regular",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question5Title": "Kas tevi vislabāk raksturo?",
+    "question5Choices": [
+        {
+            "option": "Es esmu praktisks cilvēks, mans tālrunis ir rīks darbam, produktivitātei un vairākuzdevumu veikšanai",
+            "id": "practical",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Es esmu zinātkārs cilvēks, mans tālrunis palīdz man uzturēt saikni ar kultūru un tendencēm",
+            "id": "curious",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Esmu dzīvespriecīgs cilvēks, vēlos, lai mans tālrunis atspoguļotu manu stilu un personību",
+            "id": "vibrant",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question6Title": "What best describes your storage needs?",
+    "question6Choices": [
+        {
+            "option": "I store lots of apps, downloads and files on my phone",
+            "id": "download",
+            "value": "2",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "My camera roll is full of photos and videos",
+            "id": "photos",
+            "value": "4",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I use a mix of local and cloud storage",
+            "id": "cloud",
+            "value": "6",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I don't tend to need a lot of storage on my phone",
+            "id": "noneed",
+            "value": "8",
+            "category": "",
+            "points": ""
+        }
+    ],
+    "resultsbuttontext": "Apskatīt rezultātu",
+    "loadingTitle": "Balstoties uz atbildēm, mēs domājam, ka tev patiks",
+    "bestmatch": "Jums vispiemērotākais variants",
+    "nextquestiontext": "Nākamais jautājums"
+}

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_레이어_2" data-name="레이어 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <defs>
+    <style>
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        fill: none;
+      }
+
+      .cls-2, .cls-3, .cls-4 {
+        stroke: #040000;
+      }
+
+      .cls-2, .cls-4 {
+        stroke-miterlimit: 10;
+      }
+
+      .cls-3 {
+        stroke-linejoin: round;
+        stroke-width: 4px;
+      }
+
+      .cls-5 {
+        fill: #040000;
+      }
+
+      .cls-4 {
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <g id="camera_rear_galaxy_Q7">
+    <g id="camera_rear_galaxy_Q7-2" data-name="camera_rear_galaxy_Q7">
+      <rect id="Image_container" data-name="Image container" class="cls-1" width="96" height="96"/>
+      <g id="Icon">
+        <circle id="Circle" class="cls-2" cx="49.42" cy="38.37" r="1.87"/>
+        <path id="Path" class="cls-5" d="M36.26,25.93c0,5.12-4.15,9.27-9.27,9.27s-9.27-4.15-9.27-9.27,4.15-9.27,9.27-9.27,9.27,4.15,9.27,9.27h0"/>
+        <path id="Path-2" data-name="Path" class="cls-5" d="M36.26,51.37c0,5.12-4.15,9.27-9.27,9.27s-9.27-4.15-9.27-9.27,4.15-9.27,9.27-9.27h0c5.12,0,9.27,4.15,9.27,9.27h0"/>
+        <path id="Path-3" data-name="Path" class="cls-5" d="M36.26,76.81c0,5.12-4.15,9.27-9.27,9.27s-9.27-4.15-9.27-9.27,4.15-9.27,9.27-9.27,9.27,4.15,9.27,9.27h0"/>
+        <path id="Path-4" data-name="Path" class="cls-4" d="M27.01,12.31h0c7.19,0,13.02,5.83,13.02,13.02v52.16c0,7.19-5.83,13.01-13.02,13.01h0c-7.19,0-13.02-5.83-13.02-13.01V25.32c0-7.19,5.83-13.02,13.02-13.02Z"/>
+        <path id="Path-5" data-name="Path" class="cls-3" d="M6,92V6h86"/>
+      </g>
+    </g>
+  </g>
+</svg>

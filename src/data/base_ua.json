@@ -1,0 +1,160 @@
+{
+    "welcomeTitle": "Need help finding the right foldable?",
+    "welcomeText": "Answer a few questions to find your new foldable",
+    "startButtonText": "Find my foldable ",
+    "question1Title": "Як ви переважно використовуєте свій смартфон щодня?",
+    "question1Choices": [
+        {
+            "option": "Робота, ігри та виконання задач",
+            "id": "dailyuse",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Перегляд відео, соцмереж і пошук нового контенту",
+            "id": "leisure",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Зйомка селфі та створення контенту",
+            "id": "photography",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question2Title": "Що для вас найважливіше в дизайні телефона?",
+    "question2Choices": [
+        {
+            "option": "Максимально просторий екран для максимальної продуктивності",
+            "id": "bigscreen",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Екран, створений для перегляду та пошуку контенту",
+            "id": "browsing",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Компактний телефон, який легко поміщається в кишеню",
+            "id": "compact",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question3Title": "Які характеристики камери для вас найважливіші?",
+    "question3Choices": [
+        {
+            "option": "Потужна камера, що дозволяє робити фото професійної якості за будь-яких умов",
+            "id": "prograde",
+            "value": "2",
+             "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "Надійна камера, що фіксує повсякденні моменти та спогади",
+            "id": "selfies",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "Універсальна та креативна камера для селфі, дописів у соцмережах і зйомки відео",
+            "id": "video",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question4Title": "Наскільки важлива для вас ємність акумулятора?",
+    "question4Choices": [
+        {
+            "option": "Мені потрібен телефон, який витримуватиме інтенсивне використання упродовж дня",
+            "id": "heavy",
+            "value": "2",
+            "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "Я регулярно користуюся телефоном, але не перенавантажую його",
+            "id": "travelling",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "Я віддаю перевагу компактнішому телефону, який завжди можна зарядити за необхідності",
+            "id": "regular",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question5Title": "Що найкраще вас характеризує?",
+    "question5Choices": [
+        {
+            "option": "Я практична людина, і мій телефон – це інструмент для роботи, ефективності та багатозадачності",
+            "id": "practical",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Я допитлива людина – телефон дозволяє мені бути в курсі культурних подій і трендів",
+            "id": "curious",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Я творча людина – хочу, щоб телефон відображав мій стиль та особистість",
+            "id": "vibrant",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question6Title": "What best describes your storage needs?",
+    "question6Choices": [
+        {
+            "option": "I store lots of apps, downloads and files on my phone",
+            "id": "download",
+            "value": "2",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "My camera roll is full of photos and videos",
+            "id": "photos",
+            "value": "4",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I use a mix of local and cloud storage",
+            "id": "cloud",
+            "value": "6",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I don't tend to need a lot of storage on my phone",
+            "id": "noneed",
+            "value": "8",
+            "category": "",
+            "points": ""
+        }
+    ],
+    "resultsbuttontext": "See my result",
+    "loadingTitle": "З огляду на ваші відповіді, ми вважаємо, що вам сподобається",
+    "bestmatch": "Your best match",
+    "nextquestiontext": "Next question"
+}

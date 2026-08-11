@@ -1,0 +1,211 @@
+{
+  "Galaxy Z Fold8": {
+    "price": [
+      {
+        "pricetext": "Від 3 439,96 ₴/міс. або 85 999 ₴"
+      }
+    ],
+    "why": [
+      {
+        "titletext": "Чому ми вважаємо, що вам сподобається цей телефон",
+        "introtext": "Ваш незамінний супутник у світі культури, трендів і нових відкриттів – створений, щоб надихати вас будь-де.",
+        "reasons": [
+          {
+            "reasonone": "Екран, створений для контенту: яскравий та оптимізований для гортання, перегляду та пошуку",
+            "reasontwo": "Потужність і компактність: ідеальний баланс між продуктивністю і дизайном, що завжди з вами",
+            "reasonthree": "Наш найлегший складаний смартфон на сьогодні: міцний і надійний, навіть після багаторазового складання"
+          }
+        ]
+      }
+    ],
+    "keyfeatures": [
+      {
+        "title" : "Key Features",
+        "design": "Дизайн: унікальна нова складана конструкція з основним екраном діагоналлю 7,6 дюйма",
+        "battery": "Акумулятор: до 26 години відтворення відео",
+        "processor": "",
+        "durability": "Міцність: рамка Armor Aluminium забезпечує підвищений рівень захисту",
+        "camera": "Камера: ультраширококутна камера 50 МП для знімків високої якості"
+      }
+    ],
+    "colors": [
+      {
+        "hex": "#3c5b8a",
+        "name": "Blue Shadow",
+        "sku": "SM-F766BDBGEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_1_MainImage.jpg",
+        "image1": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_2_Dimensions.jpg",
+        "image2": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_3_Colours.jpg",
+        "image3": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_4_FrontandBack.jpg",
+        "image4": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_5_ClosedFront.jpg",
+        "image5": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_6_ClosedBack.jpg",
+        "image6": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_7_Camera.jpg",
+        "image7": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_8_AllStates.jpg",
+        "image8": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_9_AllStatesOverlap.jpg"
+      }
+    ],
+    "storage": [
+      {
+        "optionLocalName": "256 GB",
+        "optionValue": "256"
+      },
+      {
+        "optionLocalName": "512 GB",
+        "optionValue": "512"
+      }
+    ],
+    "productLink": [
+      {
+        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7/buy/",
+        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7/"
+      }
+    ],
+     "productLinkText": [
+      {
+        "buynowText": "Buy Now",
+        "learnLink": "Learn More"
+      }
+    ]
+  },
+  "Galaxy Z Flip8": {
+     "price": [
+      {
+        "pricetext": "Від 2 399,96 ₴/міс. або 59 999 ₴"
+      }
+    ],
+    "why": [
+      {
+        "titletext": "Чому ми вважаємо, що вам сподобається цей телефон",
+        "introtext": "Створений для тих, хто шукає смартфон, який відображатиме їхній стиль: виразний, сучасний і готовий рушати за вами будь-куди.",
+        "reasons": [
+          {
+            "reasonone": "Компактний і зручний: достатньо мініатюрний, щоб брати його з собою куди завгодно, не поступаючись при цьому стилем",
+            "reasontwo": "Відкидний екран, створений для селфі: знімайте себе у найкращому ракурсі, коли тільки забажаєте",
+            "reasonthree": "Створіть свій власний образ: широкий вибір кольорів та аксесуарів, що підкреслять вашу індивідуальність"
+
+          }
+        ]
+      }
+    ],
+    "keyfeatures": [
+      {
+        "title" : "Key Features",
+        "design": "Дизайн: наша найлегша і найтонша модель Flip за всю історію – вагою 180 грамів і товщиною 6,1 міліметра",
+        "battery": "Акумулятор: до 31 години відтворення відео",
+        "processor": "Процесор: потужний процесор Exynos 2600 ",
+        "durability": "Міцність: рамка Armor Aluminium забезпечує підвищений рівень захисту",
+        "camera": ""
+      }
+    ],
+     "colors": [
+      {
+        "hex": "#212721",
+        "name": "Black",
+        "sku": "SM-F761BZKGEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_1_MainImage.jpg",
+        "image1": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_2_Dimensions.jpg",
+        "image2": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_3_Colours.jpg",
+        "image3": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_4_Open.jpg",
+        "image4": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_5_OpenHalf.jpg",
+        "image5": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_6_OpenandClosed.jpg",
+        "image6": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_7_AllStates.jpg",
+        "image7": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_8_Camera.jpg",
+        "image8": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_9_AllStates2.jpg"
+      }
+    ],
+    "storage": [
+      {
+        "optionLocalName": "128 GB",
+        "optionValue": "128"
+      },
+      {
+        "optionLocalName": "256 GB",
+        "optionValue": "256"
+      }
+    ],
+    "productLink": [
+      {
+        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7-fe/buy/",
+        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7-fe/"
+      }
+    ],
+     "productLinkText": [
+      {
+        "buynowText": "Buy Now",
+        "learnLink": "Learn More"
+      }
+    ]
+  },
+  "Galaxy Z Fold8 Ultra": {
+       "price": [
+      {
+        "pricetext": "Від 3 799,96 ₴/міс. або 94 999 ₴"
+      }
+    ],
+    "why": [
+      {
+        "titletext": "Чому ми вважаємо, що вам сподобається цей телефон",
+        "introtext": "Ваш незамінний помічник для підвищення продуктивності, створений для тих, хто вибирає найкраще і потребує максимуму від кожного дня.",
+        "reasons": [
+          {
+            "reasonone": "Великий екран: легко виконуйте кілька задач одночасно, розміщуючи вікна поруч",
+            "reasontwo": "Безкомпромісна потужність та акумулятор: найпотужніший складаний смартфон із тривалим часом автономної роботи",
+            "reasonthree": "Професійна камера: неперевершені фото за будь-яких умов"
+          }
+        ]
+      }
+    ],
+    "keyfeatures": [
+      {
+        "title" : "Key Features",
+        "design": "Дизайн: великий 8-дюймовий основний екран для максимальної продуктивності",
+        "battery": "Акумулятор: до 27 години відтворення відео",
+        "processor": "Продуктивність: потужний процесор Snapdragon 8 Elite Gen 5 для Galaxy",
+        "durability": "",
+        "camera": "Камера: ширококутна камера 200 МП і зйомка відео у форматі 8K"
+      }
+    ],
+  "colors": [
+      {
+        "hex": "#3c5b8a",
+        "name": "Violet shadow",
+        "sku": "SM-F966BDBBEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_1_MainImage.jpg",
+        "image1": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_2_Dimensions.jpg",
+        "image2": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_3_Colours.jpg",
+        "image3": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_4_FrontandBack.jpg",
+        "image4": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_5_Closed.jpg",
+        "image5": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_6_Open.jpg",
+        "image6": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_7_Camera.jpg",
+        "image7": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_8_SideView.jpg",
+        "image8": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_9_AllStates.jpg"
+      }
+    ],
+    "storage": [
+      {
+        "optionLocalName": "256 GB",
+        "optionValue": "256"
+      },
+      {
+        "optionLocalName": "512 GB",
+        "optionValue": "512"
+      },
+      {
+        "optionLocalName": "1 TB",
+        "optionValue": "1024"
+      }
+    ],
+    "productLink": [
+      {
+        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-fold7/buy/",
+        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-fold7/"
+      }
+    ],
+     "productLinkText": [
+      {
+        "buynowText": "Buy Now",
+        "learnLink": "Learn More"
+      }
+    ]
+  }
+}

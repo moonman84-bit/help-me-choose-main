@@ -1,0 +1,160 @@
+{
+    "welcomeTitle": "Keni nevojë për ndihmë për të gjetur pajisjen e duhur të palosshme?",
+    "welcomeText": "Përgjigjuni disa pyetjeve për të gjetur pajisjen tuaj të re të palosshme",
+    "startButtonText": "Gjeni pajisjen time të palosshme",
+    "question1Title": "Si e përdorni kryesisht telefonin tuaj çdo ditë?",
+    "question1Choices": [
+        {
+            "option": "Punë, lojërat dhe kryerja e detyrave",
+            "id": "dailyuse",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Transmetimi i videove, shfletimi i mediave sociale dhe zbulimi i përmbajtjes së re",
+            "id": "leisure",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Bërja e selfieve dhe krijimi i përmbajtjes",
+            "id": "photography",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question2Title": "Çfarë ka më shumë rëndësi në dizajnin e telefonit tuaj?",
+    "question2Choices": [
+        {
+            "option": "Hapësirë ​​maksimale e ekranit për produktivitet maksimal",
+            "id": "bigscreen",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Një ekran i ndërtuar për të parë dhe shfletuar përmbajtje",
+            "id": "browsing",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Një telefon kompakt që futet lehtësisht në xhep",
+            "id": "compact",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question3Title": "Çfarë lloj përvoje me kamerën ka më shumë rëndësi për ju?",
+    "question3Choices": [
+        {
+            "option": "Një kamerë e fuqishme që shkrep foto të nivelit profesional në çdo situatë",
+            "id": "prograde",
+            "value": "2",
+             "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "Një kamerë e besueshme që kap momentet dhe kujtimet e përditshme",
+            "id": "selfies",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "Një kamerë fleksibile dhe argëtuese për selfie, media sociale dhe video",
+            "id": "video",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question4Title": "Sa e rëndësishme është jeta e baterisë për ju?",
+    "question4Choices": [
+        {
+            "option": "Më duhet një telefon që mund të përballojë përdorim intensiv gjatë gjithë ditës.",
+            "id": "heavy",
+            "value": "2",
+            "category": "Q8",
+            "points": "1"
+        },
+        {
+            "option": "E përdor telefonin rregullisht, por nuk e sforcoj shumë.",
+            "id": "travelling",
+            "value": "4",
+            "category": "H8",
+            "points": "1"
+        },
+        {
+            "option": "Preferoj një telefon më të vogël dhe mund të karikohet kur është e nevojshme.",
+            "id": "regular",
+            "value": "6",
+            "category": "B8",
+            "points": "1"
+        }
+    ],
+    "question5Title": "Cili ju përshkruan më së miri?",
+    "question5Choices": [
+        {
+            "option": "Jam një person praktik - telefoni im është një mjet për punë, produktivitet dhe kryerjen e shumë detyrave njëkohësisht.",
+            "id": "practical",
+            "value": "2",
+            "category": "Q8",
+            "points": "2"
+        },
+        {
+            "option": "Jam një person kurioz - telefoni im më mban të lidhur me kulturën dhe trendet.",
+            "id": "curious",
+            "value": "4",
+            "category": "H8",
+            "points": "2"
+        },
+        {
+            "option": "Jam një person plot gjallëri - dua që telefoni im të pasqyrojë stilin dhe personalitetin tim.",
+            "id": "vibrant",
+            "value": "6",
+            "category": "B8",
+            "points": "2"
+        }
+    ],
+    "question6Title": "What best describes your storage needs?",
+    "question6Choices": [
+        {
+            "option": "I store lots of apps, downloads and files on my phone",
+            "id": "download",
+            "value": "2",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "My camera roll is full of photos and videos",
+            "id": "photos",
+            "value": "4",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I use a mix of local and cloud storage",
+            "id": "cloud",
+            "value": "6",
+            "category": "",
+            "points": ""
+        },
+        {
+            "option": "I don't tend to need a lot of storage on my phone",
+            "id": "noneed",
+            "value": "8",
+            "category": "",
+            "points": ""
+        }
+    ],
+    "resultsbuttontext": "Shikoni rezultatin tim",
+    "loadingTitle": "Bazuar në përgjigjet tuaja, mendojmë se do t'ju pëlqejë",
+    "bestmatch": "Përputhja juaj më e mirë",
+    "nextquestiontext": "Pyetja tjetër"
+}
