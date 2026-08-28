@@ -1,7 +1,7 @@
 {
-    "welcomeTitle": "Need help finding the right foldable?",
-    "welcomeText": "Answer a few questions to find your new foldable",
-    "startButtonText": "Find my foldable ",
+    "welcomeTitle": "Допомогти знайти складаний смартфон для вас?",
+    "welcomeText": "Дайте відповідь на кілька запитань, щоб знайти свій новий складаний смартфон",
+    "startButtonText": "Знайти мій складаний смартфон",
     "question1Title": "Як ви переважно використовуєте свій смартфон щодня?",
     "question1Choices": [
         {
@@ -153,8 +153,8 @@
             "points": ""
         }
     ],
-    "resultsbuttontext": "See my result",
+    "resultsbuttontext": "Переглянути результат",
     "loadingTitle": "З огляду на ваші відповіді, ми вважаємо, що вам сподобається",
-    "bestmatch": "Your best match",
-    "nextquestiontext": "Next question"
+    "bestmatch": "Найкращий варіант для вас",
+    "nextquestiontext": "Наступне запитання"
 }

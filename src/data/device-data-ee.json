@@ -1,0 +1,211 @@
+{
+  "Galaxy Fold8": {
+    "price": [
+      {
+        "pricetext": "Alates 86,21 €/kuu. Või 2 069,00 €"
+      }
+    ],
+    "why": [
+      {
+        "titletext": "Miks me arvame, et see telefon sulle meeldib?",
+        "introtext": "Sinu ideaalne kaaslane kultuuri, trendide ja avastuste jaoks – loodud sind kõikjal inspireerima.",
+        "reasons": [
+          {
+            "reasonone": "Ekraan, mis on loodud sisu nautimiseks – erksate värvidega ning optimeeritud sirvimiseks, vaatamiseks ja avastamiseks",
+            "reasontwo": "Võimas jõudlus kohtub taskusse mahtuva disainiga – ideaalne tasakaal jõudluse ja kaasaskantavuse vahel",
+            "reasonthree": "Meie seni kõige kergem volditav telefon – vastupidav ja töökindel, voltimine voltimise järel."
+          }
+        ]
+      }
+    ],
+    "keyfeatures": [
+      {
+        "title" : "Omadused",
+        "design": "Disain: ainulaadne uus volditav disain 7.6' põhiekraaniga",
+        "battery": "Aku: Kuni 26 tundi videoesitust",
+        "processor": "",
+        "durability": "Vastupidavus: Armor Aluminum raam pakub täiendavat kaitset",
+        "camera": "Kaamera: 50 MP ülilainurkkaamera kvaliteetsete fotode jaoks"
+      }
+    ],
+    "colors": [
+      {
+        "hex": "#3c5b8a",
+        "name": "Blue Shadow",
+        "sku": "SM-F766BDBGEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_1_MainImage.jpg",
+        "image1": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_2_Dimensions.jpg",
+        "image2": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_3_Colours.jpg",
+        "image3": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_4_FrontandBack.jpg",
+        "image4": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_5_ClosedFront.jpg",
+        "image5": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_6_ClosedBack.jpg",
+        "image6": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_7_Camera.jpg",
+        "image7": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_8_AllStates.jpg",
+        "image8": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_9_AllStatesOverlap.jpg"
+      }
+    ],
+    "storage": [
+      {
+        "optionLocalName": "256 GB",
+        "optionValue": "256"
+      },
+      {
+        "optionLocalName": "512 GB",
+        "optionValue": "512"
+      }
+    ],
+    "productLink": [
+      {
+        "buyLink": "https://www.samsung.com/ee/smartphones/galaxy-fold8/buy/",
+        "learnLink": "https://www.samsung.com/ee/smartphones/galaxy-fold8/"
+      }
+    ],
+     "productLinkText": [
+      {
+        "buynowText": "Osta",
+        "learnLink": "Rohkem infot"
+      }
+    ]
+  },
+  "Galaxy Flip8": {
+     "price": [
+      {
+        "pricetext": "Alates 55,79 €/kuu. Või 1 339,00 €"
+      }
+    ],
+    "why": [
+      {
+        "titletext": "Miks me arvame, et see telefon sulle meeldib?",
+        "introtext": "Loodud neile, kes soovivad telefoni, mis sobib nende stiiliga. Stiilne, väljendusrikas ja valmis minema kõikjale, kuhu elu sind viib.",
+        "reasons": [
+          {
+            "reasonone": "Kompaktne ja taskusõbralik: piisavalt väike, et kõikjale kaasa võtta, ilma stiilis järeleandmisi tegemata",
+            "reasontwo": "Selfide tegemiseks loodud volditav ekraan: jäädvusta end oma parimast küljest alati, kui hetk seda nõuab",
+            "reasonthree": "Tee see enda omaks: valik värve ja aksessuaare, mis sobivad sinu isikupäraga"
+
+          }
+        ]
+      }
+    ],
+    "keyfeatures": [
+      {
+        "title" : "Omadused",
+        "design": "Disain: meie kõigi aegade kõige kergem ja kõige õhem Flip – 180 grammi ja 6.1 millimeetrit.",
+        "battery": "Aku: kuni 31 tundi videoesitust",
+        "processor": "Protsessor: Võimas Exynos 2600 protsessor",
+        "durability": "Vastupidavus: Armor Aluminum raam pakub täiendavat kaitset",
+        "camera": ""
+      }
+    ],
+    "colors": [
+      {
+        "hex": "#212721",
+        "name": "Black",
+        "sku": "SM-F761BZKGEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_1_MainImage.jpg",
+        "image1": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_2_Dimensions.jpg",
+        "image2": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_3_Colours.jpg",
+        "image3": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_4_Open.jpg",
+        "image4": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_5_OpenHalf.jpg",
+        "image5": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_6_OpenandClosed.jpg",
+        "image6": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_7_AllStates.jpg",
+        "image7": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_8_Camera.jpg",
+        "image8": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_9_AllStates2.jpg"
+      }
+    ],
+    "storage": [
+      {
+        "optionLocalName": "128 GB",
+        "optionValue": "128"
+      },
+      {
+        "optionLocalName": "256 GB",
+        "optionValue": "256"
+      }
+    ],
+    "productLink": [
+      {
+        "buyLink": "https://www.samsung.com/ee/smartphones/galaxy-flip8/buy/",
+        "learnLink": "https://www.samsung.com/ee/smartphones/galaxy-flip8/"
+      }
+    ],
+     "productLinkText": [
+      {
+        "buynowText": "Osta",
+        "learnLink": "Rohkem infot"
+      }
+    ]
+  },
+  "Galaxy Fold8 Ultra": {
+       "price": [
+      {
+        "pricetext": "Alates 94,54 €/kuu. Või 2 269,00 €"
+      }
+    ],
+    "why": [
+      {
+        "titletext": "Miks me arvame, et see telefon sulle meeldib?",
+        "introtext": "Sinu ülim tootlikkuse jõujaam, loodud neile, kes nõuavad parimat ja vajavad telefoni, mis peab nende päeva igal hetkel sammu.",
+        "reasons": [
+          {
+            "reasonone": "Avar ekraan: tee mitut toimingut kõrvuti akendel",
+            "reasontwo": "Võrratu võimsus ja aku: kõige võimsam volditav seade kauakestva akuga",
+            "reasonthree": "Profitasemel kaamera: suurepärased fotod igas olukorras"
+          }
+        ]
+      }
+    ],
+    "keyfeatures": [
+      {
+        "title" : "Omadused",
+        "design": "Disain: Avar 8' põhiekraan maksimaalseks tootlikkuseks",
+        "battery": "Aku: Kuni 27 tundi videoesitust",
+        "processor": "Jõudlus: Võimas Snapdragon 8 Elite Gen 5 for Galaxy protsessor",
+        "durability": "",
+        "camera": "Kaamera: 200 MP lainurkkaamera ja 8K-video võimekus"
+      }
+    ],
+     "colors": [
+      {
+        "hex": "#3c5b8a",
+        "name": "Violet shadow",
+        "sku": "SM-F966BDBBEUB",
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_1_MainImage.jpg",
+        "image1": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_2_Dimensions.jpg",
+        "image2": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_3_Colours.jpg",
+        "image3": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_4_FrontandBack.jpg",
+        "image4": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_5_Closed.jpg",
+        "image5": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_6_Open.jpg",
+        "image6": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_7_Camera.jpg",
+        "image7": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_8_SideView.jpg",
+        "image8": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_9_AllStates.jpg"
+      }
+    ],
+    "storage": [
+      {
+        "optionLocalName": "256 GB",
+        "optionValue": "256"
+      },
+      {
+        "optionLocalName": "512 GB",
+        "optionValue": "512"
+      },
+      {
+        "optionLocalName": "1 TB",
+        "optionValue": "1024"
+      }
+    ],
+    "productLink": [
+      {
+        "buyLink": "https://www.samsung.com/ee/smartphones/galaxy-fold8-ultra/buy/",
+        "learnLink": "https://www.samsung.com/ee/smartphones/galaxy-fold8-ultra/"
+      }
+    ],
+     "productLinkText": [
+      {
+        "buynowText": "Osta",
+        "learnLink": "Rohkem infot"
+      }
+    ]
+  }
+}

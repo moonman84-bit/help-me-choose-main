@@ -1,7 +1,7 @@
 {
-    "welcomeTitle": "Need help finding the right foldable?",
-    "welcomeText": "Answer a few questions to find your new foldable",
-    "startButtonText": "Find my foldable ",
+    "welcomeTitle": "Har du brug for hjælp med at finde den rigtige foldbare telefon til dig?",
+    "welcomeText": "Svar på nogle få spørgsmål for at finde din nye foldbare telefon.",
+    "startButtonText": "Find den rette foldbare telefon til dig",
     "question1Title": "Hvordan bruger du primært din telefon hver dag?",
     "question1Choices": [
         {
@@ -153,8 +153,8 @@
             "points": ""
         }
     ],
-    "resultsbuttontext": "See my result",
+    "resultsbuttontext": "Se dit resultat",
     "loadingTitle": "På baggrund af dine svar tror vi, du vil elske",
-    "bestmatch": "Your best match",
-    "nextquestiontext": "Next question"
+    "bestmatch": "Dit bedste match",
+    "nextquestiontext": "Næste spørgsmål"
 }

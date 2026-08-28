@@ -53,21 +53,21 @@
     "question3Title": "What kind of camera experience matters most to you?",
     "question3Choices": [
         {
-            "option": "I want the best possible pro-grade photos in any situation",
+            "option": "A powerful camera that shoots pro-grade photos in any situation",
             "id": "prograde",
             "value": "2",
-             "category": "Q8",
+            "category": "Q8",
             "points": "1"
         },
         {
-            "option": "I mostly take selfies and social media content",
+            "option": "A reliable camera that captures everyday moments and memories",
             "id": "selfies",
             "value": "4",
             "category": "H8",
             "points": "1"
         },
         {
-            "option": "I regularly create video content",
+            "option": "A flexible, fun camera for selfies, social media and video",
             "id": "video",
             "value": "6",
             "category": "B8",
@@ -84,14 +84,14 @@
             "points": "1"
         },
         {
-            "option": "I'm often travelling and away from a charger",
+            "option": "I use my phone regularly but don't push it too hard",
             "id": "travelling",
             "value": "4",
             "category": "H8",
             "points": "1"
         },
         {
-            "option": "I use my phone regularly but don't push it too hard",
+            "option": "I prefer a smaller phone and can charge when needed",
             "id": "regular",
             "value": "6",
             "category": "B8",
@@ -154,8 +154,7 @@
         }
     ],
     "resultsbuttontext": "See my result",
-    "loadingTitle": "Based on your answers we think you'll love.",
-    "resultTitle": "Your Ideal Samsung Phone Match is:",
-    "retakeQuizButtonText": "Retake Quiz",
-    "viewProductsButtonText": "View Products"
+    "loadingTitle": "Based on your answers we think you'll love..",
+    "bestmatch": "Your best match",
+    "nextquestiontext": "Next question"
 }

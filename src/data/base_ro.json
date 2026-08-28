@@ -1,7 +1,7 @@
 {
-    "welcomeTitle": "Need help finding the right foldable?",
-    "welcomeText": "Answer a few questions to find your new foldable",
-    "startButtonText": "Find my foldable ",
+    "welcomeTitle": "Ai nevoie de ajutor pentru a găsi telefonul pliabil perfect?",
+    "welcomeText": "Răspunde la câteva întrebări pentru a găsi noul tău telefon pliabil.",
+    "startButtonText": "Găsește telefonul",
     "question1Title": "Cum îți folosești în principal telefonul în fiecare zi?",
     "question1Choices": [
         {
@@ -60,7 +60,7 @@
             "points": "1"
         },
         {
-            "option": "O cameră fiabilă care surprinde momentele și amintirile de zi cu zit",
+            "option": "O cameră fiabilă care surprinde momentele și amintirile de zi cu zi",
             "id": "selfies",
             "value": "4",
             "category": "H8",
@@ -153,8 +153,8 @@
             "points": ""
         }
     ],
-    "resultsbuttontext": "See my result",
+    "resultsbuttontext": "Vezi rezultatul",
     "loadingTitle": "Pe baza răspunsurilor tale, credem că o să-ți placă",
-    "bestmatch": "Your best match",
-    "nextquestiontext": "Next question"
+    "bestmatch": "Cel mai potrivit pentru tine",
+    "nextquestiontext": "Întrebarea următoare"
 }

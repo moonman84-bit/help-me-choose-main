@@ -1,7 +1,7 @@
 {
-    "welcomeTitle": "Vous avez besoin d'aide pour trouver le smartphone Foldable qui vous convient ?",
-    "welcomeText": "Répondez à quelques questions pour trouver votre nouveau téléphone pliable",
-    "startButtonText": "Trouver mon Foldable",
+    "welcomeTitle": "Besoin d’aide pour trouver le bon foldable ?",
+    "welcomeText": "Réponds à quelques questions pour découvrir ton nouveau foldable.  ",
+    "startButtonText": "Trouver mon foldable",
     "question1Title": "Comment utilisez-vous principalement votre téléphone au quotidien ?",
     "question1Choices": [
         {
@@ -155,7 +155,7 @@
     ],
     "resultsbuttontext": "Voir mon résultat",
     "loadingTitle": "D’après vos réponses, nous pensons que vous allez adorer",
-      "bestmatch": "Votre partenaire idéal",
+      "bestmatch": "Ton meilleur match",
     "nextquestiontext": "Question suivante"
 
 }

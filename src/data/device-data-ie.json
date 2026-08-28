@@ -2,7 +2,7 @@
   "Galaxy Z Fold8": {
     "price": [
       {
-        "pricetext": "From XXXXX/mo. or XXXX.XX/"
+        "pricetext": ""
       }
     ],
     "why": [
@@ -62,7 +62,7 @@
     ],
      "productLinkText": [
       {
-        "buynowText": "Buy More",
+        "buynowText": "Buy Now",
         "learnLink": "Learn More"
       }
     ]
@@ -70,7 +70,7 @@
   "Galaxy Z Flip8": {
      "price": [
       {
-        "pricetext": "From XXXXX/mo. or XXXX.XX/"
+        "pricetext": ""
       }
     ],
     "why": [
@@ -131,7 +131,7 @@
     ],
      "productLinkText": [
       {
-        "buynowText": "Buy More",
+        "buynowText": "Buy Now",
         "learnLink": "Learn More"
       }
     ]
@@ -139,7 +139,7 @@
   "Galaxy Z Fold8 Ultra": {
        "price": [
       {
-         "pricetext": "From XXXXX/mo. or XXXX.XX/"
+         "pricetext": ""
       }
     ],
     "why": [
@@ -203,7 +203,7 @@
     ],
      "productLinkText": [
       {
-        "buynowText": "Buy More",
+        "buynowText": "Buy Now",
         "learnLink": "Learn More"
       }
     ]

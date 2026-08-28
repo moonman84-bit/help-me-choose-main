@@ -2,7 +2,7 @@
   "Galaxy Z Fold8": {
     "price": [
       {
-           "pricetext": "From XXX or XX.XX/XX."
+           "pricetext": "A partire da 89,97 € al mese per 30 mesi o 2.699,00 €"
       }
     ],
     "why": [
@@ -20,7 +20,7 @@
     ],
     "keyfeatures": [
       {
-        "title" : "Key Features",
+        "title" : "Caratteristiche principali",
         "design": "Design: ampio display principale da 8' per la massima produttività",
         "battery": "Batteria: Fino a 27 ore di riproduzione video",
         "processor": "",
@@ -56,21 +56,21 @@
     ],
     "productLink": [
       {
-        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7/buy/",
-        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7/"
+        "buyLink": "https://www.samsung.com/it/smartphones/galaxy-z-fold8/buy/",
+        "learnLink": "https://www.samsung.com/it/smartphones/galaxy-z-fold8/"
       }
     ],
      "productLinkText": [
       {
-        "buynowText": "Buy More",
-        "learnLink": "Learn More"
+        "buynowText": "Acquista ora",
+        "learnLink": "Scopri di più"
       }
     ]
   },
   "Galaxy Z Flip8": {
      "price": [
       {
-          "pricetext": "From XXX or XX.XX/XX."
+          "pricetext": "A partire da 52,63 € al mese per 30 mesi o 1.579,00 €"
       }
     ],
     "why": [
@@ -89,7 +89,7 @@
     ],
     "keyfeatures": [
       {
-        "title" : "Key Features",
+        "title" : "Caratteristiche principali",
         "design": "Design: è il nostro Flip più leggero e sottile di sempre, con un peso di 180 grammi e 6,1 millimetri di spessore",
         "battery": "Batteria: fino a 31 ore di riproduzione video ",
         "processor": "Processore: potente processore Exynos 2600",
@@ -125,21 +125,21 @@
     ],
     "productLink": [
       {
-        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7-fe/buy/",
-        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7-fe/"
+        "buyLink": "https://www.samsung.com/it/smartphones/galaxy-z-flip8/buy/",
+        "learnLink": "https://www.samsung.com/it/smartphones/galaxy-z-flip8/"
       }
     ],
      "productLinkText": [
       {
-        "buynowText": "Buy More",
-        "learnLink": "Learn More"
+        "buynowText": "Acquista ora",
+        "learnLink": "Scopri di più"
       }
     ]
   },
   "Galaxy Z Fold8 Ultra": {
        "price": [
       {
-          "pricetext": "From XXX or XX.XX/XX."
+          "pricetext": "A partire da 83,30 € al mese per 30 mesi o 2.499,00 €"
       }
     ],
     "why": [
@@ -157,7 +157,7 @@
     ],
     "keyfeatures": [
       {
-        "title" : "Key Features",
+        "title" : "Caratteristiche principali",
         "design": "Design: ampio display principale da 8' per la massima produttività",
         "battery": "Batteria: Fino a 27 ore di riproduzione video",
         "processor": "Prestazioni: Potente processore Snapdragon 8 Elite Gen 5 for Galaxy",
@@ -197,14 +197,14 @@
     ],
     "productLink": [
       {
-        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-fold7/buy/",
-        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-fold7/"
+        "buyLink": "https://www.samsung.com/it/smartphones/galaxy-z-fold8-ultra/buy/",
+        "learnLink": "https://www.samsung.com/it/smartphones/galaxy-z-fold8-ultra/"
       }
     ],
      "productLinkText": [
       {
-        "buynowText": "Buy More",
-        "learnLink": "Learn More"
+        "buynowText": "Acquista ora",
+        "learnLink": "Scopri di più"
       }
     ]
   }

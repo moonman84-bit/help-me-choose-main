@@ -2,7 +2,7 @@
   "Galaxy Z Fold8": {
     "price": [
       {
-        "pricetext": "Από 63,31 €/μήνα άτοκα για 36 μήνες ή 2.279,00 €"
+        "pricetext": "63,31 €/mo. or {2} 2.279,00 €"
       }
     ],
     "why": [
@@ -20,7 +20,7 @@
     ],
     "keyfeatures": [
       {
-        "title" : "Key Features",
+        "title" : "Βασικά χαρακτηριστικά",
         "design": "Σχεδιασμός: νέο αναδιπλούμενο σχήμα με κύρια οθόνη 7.6 inch",
         "battery": "Μπαταρία: Έως 26 ώρες αναπαραγωγής βίντεο",
         "processor": "",
@@ -56,21 +56,21 @@
     ],
     "productLink": [
       {
-        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7/buy/",
-        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7/"
+        "buyLink": "https://www.samsung.com/gr/smartphones/galaxy-z-fold8/buy/",
+        "learnLink": "https://www.samsung.com/gr/smartphones/galaxy-z-fold8/"
       }
     ],
     "productLinkText": [
       {
-        "buynowText": "Buy Now",
-        "learnLink": "Learn More"
+        "buynowText": "Αγορά",
+        "learnLink": "Μάθετε περισσότερα"
       }
     ]
   },
   "Galaxy Z Flip8": {
      "price": [
       {
-        "pricetext": "From £849.00 or £19.07/mo."
+        "pricetext": "43,03 €/mo. or {2} 1.549,00 €"
       }
     ],
     "why": [
@@ -89,7 +89,7 @@
     ],
     "keyfeatures": [
       {
-        "title" : "Key Features",
+        "title" : "Βασικά χαρακτηριστικά",
         "design": "Σχεδιασμός: το ελαφρύτερο και λεπτότερο Flip μας μέχρι σήμερα, με βάρος 180 γραμμάρια και πάχος 6.1 χιλιοστά.",
         "battery": "Μπαταρία: έως 31 ώρες αναπαραγωγής βίντεο ",
         "processor": "Επεξεργαστής: Ισχυρός επεξεργαστής Exynos 2600 ",
@@ -131,15 +131,15 @@
     ],
      "productLinkText": [
       {
-        "buynowText": "Buy Now",
-        "learnLink": "Learn More"
+        "buynowText": "Αγορά",
+        "learnLink": "Μάθετε περισσότερα"
       }
     ]
   },
   "Galaxy Z Fold8 Ultra": {
        "price": [
       {
-        "pricetext": "From £1,799.00 or £40.40/mo."
+        "pricetext": "68,86 €/mo. or {2} 2.479,00 €"
       }
     ],
     "why": [
@@ -157,7 +157,7 @@
     ],
     "keyfeatures": [
       {
-        "title" : "Key Features",
+        "title" : "Βασικά χαρακτηριστικά",
         "design": "Σχεδιασμός: Ευρύχωρη κύρια οθόνη 8 inch για μέγιστη παραγωγικότητα",
         "battery": "Μπαταρία: Έως 27 ώρες αναπαραγωγής βίντεο",
         "processor": "Απόδοση: Ισχυρός επεξεργαστής Snapdragon 8 Elite Gen 5 για Galaxy",
@@ -203,8 +203,8 @@
     ],
     "productLinkText": [
       {
-        "buynowText": "Buy Now",
-        "learnLink": "Learn More"
+        "buynowText": "Αγορά",
+        "learnLink": "Μάθετε περισσότερα"
       }
     ]
   }

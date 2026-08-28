@@ -1,7 +1,7 @@
 {
-    "welcomeTitle": "Need help finding the right foldable?",
-    "welcomeText": "Answer a few questions to find your new foldable",
-    "startButtonText": "Find my foldable ",
+    "welcomeTitle": "Kas vajad abi sobiva kokkupandava leidmisel?",
+    "welcomeText": "Vasta mõnele küsimusele, et leida endale uus kokkupandav toode",
+    "startButtonText": "Leia minu kokkupandav toode",
     "question1Title": "Kuidas sa oma telefoni igapäevaselt kasutad?",
     "question1Choices": [
         {
@@ -115,7 +115,7 @@
             "points": "2"
         },
         {
-            "option": "I'm a vibrant person - I want my phone to reflect my style and personality",
+            "option": "Olen särav inimene – tahan, et mu telefon peegeldaks mu stiili ja isiksust",
             "id": "vibrant",
             "value": "6",
             "category": "B8",
@@ -153,8 +153,8 @@
             "points": ""
         }
     ],
-    "resultsbuttontext": "See my result",
-    "loadingTitle": "Olen särav inimene – tahan, et mu telefon peegeldaks mu stiili ja isiksust",
-    "bestmatch": "Your best match",
-    "nextquestiontext": "Next question"
+    "resultsbuttontext": "Vaata minu tulemust",
+    "loadingTitle": "Sinu vastuste põhjal arvame, et sulle meeldib..",
+    "bestmatch": "Sinu parim vaste",
+    "nextquestiontext": "Järgmine küsimus"
 }

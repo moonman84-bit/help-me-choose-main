@@ -20,7 +20,7 @@
     ],
     "keyfeatures": [
       {
-        "title" : "Key Features",
+        "title" : "Keskeiset toiminnot",
         "design": "Muotoilu: ainutlaatuinen, uusi taittuva muoto ja 7,6 tuuman päänäyttö",
         "battery": "Akku: jopa 26 tuntia videontoistoa",
         "processor": "",
@@ -62,8 +62,8 @@
     ],
       "productLinkText": [
       {
-        "buynowText": "Buy More",
-        "learnLink": "Learn More"
+        "buynowText": "Osta nyt",
+        "learnLink": "Lue lisää"
       }
     ]
   },
@@ -89,7 +89,7 @@
     ],
     "keyfeatures": [
       {
-        "title" : "Key Features",
+        "title" : "Keskeiset toiminnot",
         "design": "Design: kaikkien aikojen kevyin ja ohuin Flip, 180 grammaa ja 6,1 millimetriä",
         "battery": "Akku: jopa 31 tuntia videontoistoa",
         "processor": "Prosessori: tehokas Exynos 2600 -prosessori",
@@ -131,8 +131,8 @@
     ],
       "productLinkText": [
       {
-        "buynowText": "Buy More",
-        "learnLink": "Learn More"
+        "buynowText": "Osta nyt",
+        "learnLink": "Lue lisää"
       }
     ]
   },
@@ -157,7 +157,7 @@
     ],
     "keyfeatures": [
       {
-        "title" : "Key Features",
+        "title" : "Keskeiset toiminnot",
         "design": "Muotoilu: laaja 8-tuumainen päänäyttö maksimaaliseen tuottavuuteen",
         "battery": "Akku: jopa 27 tuntia videontoistoa",
         "processor": "Suorituskyky: tehokas Snapdragon 8 Elite Gen 5 for Galaxy -prosessori",
@@ -203,8 +203,8 @@
     ],
       "productLinkText": [
       {
-        "buynowText": "Buy More",
-        "learnLink": "Learn More"
+        "buynowText": "Osta nyt",
+        "learnLink": "Lue lisää"
       }
     ]
   }

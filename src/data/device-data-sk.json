@@ -20,7 +20,7 @@
     ],
     "keyfeatures": [
       {
-        "title" : "Key Features",
+        "title" : "Kľúčové vlastnosti",
         "design": "Dizajn: unikátny, nový skladací tvar so 7,6-palcovým hlavným displejom",
         "battery": "Batéria: Až 26 hodín prehrávania videa",
         "processor": "",
@@ -56,14 +56,14 @@
     ],
     "productLink": [
       {
-        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7/buy/",
-        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7/"
+        "buyLink": "https://www.samsung.com/sk/smartphones/galaxy-z-fold8/buy/",
+        "learnLink": "https://www.samsung.com/sk/smartphones/galaxy-z-fold8/"
       }
     ],
      "productLinkText": [
       {
-        "buynowText": "Buy Now",
-        "learnLink": "Learn More"
+        "buynowText": "Kúpiť teraz",
+        "learnLink": "Zistiť viac"
       }
     ]
   },
@@ -89,7 +89,7 @@
     ],
     "keyfeatures": [
       {
-        "title" : "Key Features",
+        "title" : "Kľúčové vlastnosti",
         "design": "Dizajn: je to náš vôbec najľahší a najtenší Flip s hmotnosťou 180 gramov a hrúbkou 6,1 milimetra",
         "battery": "Batéria: až 31 hodín prehrávania videa",
         "processor": "Procesor: Výkonný procesor Exynos 2600 ",
@@ -125,14 +125,14 @@
     ],
     "productLink": [
       {
-        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7-fe/buy/",
-        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7-fe/"
+        "buyLink": "https://www.samsung.com/sk/smartphones/galaxy-z-flip8/buy/",
+        "learnLink": "https://www.samsung.com/sk/smartphones/galaxy-z-flip8/"
       }
     ],
      "productLinkText": [
       {
-        "buynowText": "Buy Now",
-        "learnLink": "Learn More"
+        "buynowText": "Kúpiť teraz",
+        "learnLink": "Zistiť viac"
       }
     ]
   },
@@ -157,7 +157,7 @@
     ],
     "keyfeatures": [
       {
-        "title" : "Key Features",
+        "title" : "Kľúčové vlastnosti",
         "design": "Dizajn: Priestranný 8-palcový hlavný displej pre maximálnu produktivitu",
         "battery": "Batéria: Až 27 hodín prehrávania videa",
         "processor": "Výkon: Výkonný procesor Snapdragon 8 Elite Gen 5 for Galaxy",
@@ -197,14 +197,14 @@
     ],
     "productLink": [
       {
-        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-fold7/buy/",
-        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-fold7/"
+        "buyLink": "https://www.samsung.com/sk/smartphones/galaxy-z-fold8-ultra/buy/",
+        "learnLink": "https://www.samsung.com/sk/smartphones/galaxy-z-fold8-ultra/"
       }
     ],
      "productLinkText": [
       {
-        "buynowText": "Buy Now",
-        "learnLink": "Learn More"
+        "buynowText": "Kúpiť teraz",
+        "learnLink": "Zistiť viac"
       }
     ]
   }

@@ -20,7 +20,7 @@
     ],
     "keyfeatures": [
       {
-        "title" : "Key Features",
+        "title" : "De viktigste funksjonene",
         "design": "Design: unik, ny sammenleggbar form med 7.6-tommers hovedskjerm",
         "battery": "Batteri: Opptil 26 timer med videoavspilling",
         "processor": "",
@@ -56,14 +56,14 @@
     ],
     "productLink": [
       {
-        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-fold8/buy/",
-        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-fold8/"
+        "buyLink": "https://www.samsung.com/no/smartphones/galaxy-z-fold8/buy/",
+        "learnLink": "https://www.samsung.com/no/smartphones/galaxy-z-fold8/"
       }
     ],
       "productLinkText": [
       {
-         "buynowText": "Buy More",
-        "learnLink": "Learn More"
+         "buynowText": "Kjøp nå",
+        "learnLink": "Les mer"
       }
     ]
   },
@@ -89,7 +89,7 @@
     ],
     "keyfeatures": [
       {
-        "title" : "Key Features",
+        "title" : "De viktigste funksjonene",
         "design": "Design: vår letteste og tynneste Flip noensinne, med 180 gram og 6,1 millimeter tykkelse",
         "battery": "Batteri: opptil 31 timer videoavspilling",
         "processor": "Prosessor: Kraftfull Exynos 2600-prosessor",
@@ -125,14 +125,14 @@
     ],
     "productLink": [
       {
-        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip8/buy/",
-        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip8/"
+        "buyLink": "https://www.samsung.com/no/smartphones/galaxy-z-flip8/buy/",
+        "learnLink": "https://www.samsung.com/no/smartphones/galaxy-z-flip8/"
       }
     ],
       "productLinkText": [
       {
-          "buynowText": "Buy More",
-        "learnLink": "Learn More"
+          "buynowText": "Kjøp nå",
+        "learnLink": "Les mer"
       }
     ]
   },
@@ -157,7 +157,7 @@
     ],
     "keyfeatures": [
       {
-        "title" : "Key Features",
+        "title" : "De viktigste funksjonene",
         "design": "Design: Stor 8-tommers hovedskjerm for maksimal produktivitet",
         "battery": "Batteri: Opptil 27 timer med videoavspilling",
         "processor": "Ytelse: kraftfull Snapdragon 8 Elite Gen 5 for Galaxy-prosessor",
@@ -203,8 +203,8 @@
     ],
       "productLinkText": [
       {
-         "buynowText": "Buy More",
-        "learnLink": "Learn More"
+         "buynowText": "Kjøp nå",
+        "learnLink": "Les mer"
       }
     ]
   }

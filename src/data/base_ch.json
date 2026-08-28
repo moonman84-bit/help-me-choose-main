@@ -1,7 +1,7 @@
 {
-    "welcomeTitle": "Need help finding the right foldable?",
-    "welcomeText": "Answer a few questions to find your new foldable",
-    "startButtonText": "Find my foldable ",
+    "welcomeTitle": "Brauchst du Hilfe, das richtige Foldable zu finden?",
+    "welcomeText": "Beantworte ein paar Fragen und finde dein neues Foldable.",
+    "startButtonText": "Mein Foldable finden",
     "question1Title": "Wofür nutzt du dein Smartphone hauptsächlich im Alltag?",
     "question1Choices": [
         {
@@ -153,8 +153,8 @@
             "points": ""
         }
     ],
-    "resultsbuttontext": "See my result",
+    "resultsbuttontext": "Mein Ergebnis ansehen",
     "loadingTitle": "Basierend auf auf deinen Antworten glauben wir, dass dieses Smartphone am besten zu dir passt …",
-    "bestmatch": "Your best match",
-    "nextquestiontext": "Next question"
+    "bestmatch": "Dein perfektes Match",
+    "nextquestiontext": "Nächste Frage"
 }

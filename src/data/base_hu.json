@@ -1,7 +1,7 @@
 {
-    "welcomeTitle": "Need help finding the right foldable?",
-    "welcomeText": "Answer a few questions to find your new foldable",
-    "startButtonText": "Find my foldable ",
+    "welcomeTitle": "Segítségre van szükséged a megfelelő Z szériás modell kiválasztásához?",
+    "welcomeText": "Válaszolj pár kérdésre, hogy megtaláld a hozzád illő Z szériás készüléket!",
+    "startButtonText": "Találd meg a hozzád illő Z szériás készüléket!",
     "question1Title": "Hogyan használod főként a telefont nap mint nap?",
     "question1Choices": [
         {
@@ -153,8 +153,8 @@
             "points": ""
         }
     ],
-    "resultsbuttontext": "See my result",
+    "resultsbuttontext": "Mutasd az erdeményt",
     "loadingTitle": "A válaszaid alapján úgy gondoljuk, imádni fogod a következőt: ",
-   "bestmatch": "Your best match",
-    "nextquestiontext": "Next question"
+   "bestmatch": "Legjobb választás neked",
+    "nextquestiontext": "Következő kérdés"
 }

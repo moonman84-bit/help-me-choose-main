@@ -1,7 +1,7 @@
 {
-    "welcomeTitle": "Need help finding the right foldable?",
-    "welcomeText": "Answer a few questions to find your new foldable",
-    "startButtonText": "Find my foldable ",
+    "welcomeTitle": "Potrebuješ pomoc s výberom správného skladacieho telefónu?",
+    "welcomeText": "Odpovedz na pár otázok a nájdi si svoj nový skladací telefón",
+    "startButtonText": "Nájsť môj skladací telefón",
     "question1Title": "Ako používaš svoj telefón počas dňa?",
     "question1Choices": [
         {
@@ -153,8 +153,8 @@
             "points": ""
         }
     ],
-    "resultsbuttontext": "See my result",
+    "resultsbuttontext": "Zobraziť môj výsledok",
     "loadingTitle": "Na základe tvojich odpovedí si myslíme, že sa ti bude páčiť",
-   "bestmatch": "Your best match",
-    "nextquestiontext": "Next question"
+   "bestmatch": "Najvhodnejší telefón pre teba",
+    "nextquestiontext": "Ďalšia otázka"
 }

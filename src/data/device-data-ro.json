@@ -12,15 +12,15 @@
         "reasons": [
           {
             "reasonone": "Un ecran creat pentru conținut: vibrant și optimizat pentru scrolling, vizionare și descoperire",
-            "reasontwo": "Power meets pocketability — a great balance of performance and a design that goes everywhere you do",
-            "reasonthree": "Puterea întâlnește portabilitatea: un echilibru excelent între performanță și un design care te însoțește oriunde mergid"
+            "reasontwo": "Puterea întâlnește portabilitatea: un echilibru excelent între performanță și un design care te însoțește oriunde mergi",
+            "reasonthree": "Cel mai ușor pliabil al nostru de până acum: durabil și fiabil, pliere după pliere"
           }
         ]
       }
     ],
     "keyfeatures": [
       {
-        "title" : "Key Features",
+        "title" : "Specificații",
         "design": "Design: formă pliabilă nouă, unică, cu ecran principal de 7,6 inchi",
         "battery": "Baterie: Până la 26 de ore de redare video",
         "processor": "",
@@ -56,14 +56,14 @@
     ],
     "productLink": [
       {
-        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7/buy/",
-        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7/"
+        "buyLink": "https://www.samsung.com/ro/smartphones/galaxy-z-fold8/buy/",
+        "learnLink": "https://www.samsung.com/ro/smartphones/galaxy-z-fold8/"
       }
     ],
      "productLinkText": [
       {
-        "buynowText": "Buy Now",
-        "learnLink": "Learn More"
+        "buynowText": "Cumpără acum",
+        "learnLink": "Află mai multe"
       }
     ]
   },
@@ -89,7 +89,7 @@
     ],
     "keyfeatures": [
       {
-        "title" : "Key Features",
+        "title" : "Specificații",
         "design": "Design: cel mai ușor și mai subțire Flip de până acum, la 180 de grame și 6,1 milimetri",
         "battery": "Baterie: până la 31 de ore de redare video",
         "processor": "Procesor: Procesor puternic Exynos 2600",
@@ -125,14 +125,14 @@
     ],
     "productLink": [
       {
-        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7-fe/buy/",
-        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7-fe/"
+        "buyLink": "https://www.samsung.com/ro/smartphones/galaxy-z-flip8/buy/",
+        "learnLink": "https://www.samsung.com/ro/smartphones/galaxy-z-flip8/"
       }
     ],
      "productLinkText": [
       {
-        "buynowText": "Buy Now",
-        "learnLink": "Learn More"
+        "buynowText": "Cumpără acum",
+        "learnLink": "Află mai multe"
       }
     ]
   },
@@ -157,7 +157,7 @@
     ],
     "keyfeatures": [
       {
-        "title" : "Key Features",
+        "title" : "Specificații",
         "design": "Design: Ecran principal generos, de 8 inchi, pentru productivitate maximă",
         "battery": "Baterie: Până la 27 de ore de redare video",
         "processor": "Performanță: Procesor puternic Snapdragon 8 Elite Gen 5 for Galaxy",
@@ -197,14 +197,14 @@
     ],
     "productLink": [
       {
-        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-fold7/buy/",
-        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-fold7/"
+        "buyLink": "https://www.samsung.com/ro/smartphones/galaxy-z-fold8-ultra/buy/",
+        "learnLink": "https://www.samsung.com/ro/smartphones/galaxy-z-fold8-ultra/"
       }
     ],
      "productLinkText": [
       {
-        "buynowText": "Buy Now",
-        "learnLink": "Learn More"
+        "buynowText": "Cumpără acum",
+        "learnLink": "Află mai multe"
       }
     ]
   }

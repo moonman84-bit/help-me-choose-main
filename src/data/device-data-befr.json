@@ -2,7 +2,7 @@
   "Galaxy Z Fold8": {
     "price": [
       {
-        "pricetext": "From XX.XX or  XX.XX ."
+        "pricetext": "À partir de 1.999,00"
       }
     ],
     "why": [
@@ -20,7 +20,7 @@
     ],
     "keyfeatures": [
       {
-        "title" : "Aperçu",
+        "title" : "Caractéristiques clés",
         "design": "Design : nouvelle forme pliable unique avec écran principal de 7.6 inch",
         "battery": "Batterie : jusqu’à 26 heures de lecture vidéo",
         "processor": "",
@@ -56,21 +56,21 @@
     ],
     "productLink": [
       {
-        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-fold8/buy/",
-        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-fold8/"
+        "buyLink": "https://www.samsung.com/be_fr/smartphones/galaxy-z-fold8/buy/",
+        "learnLink": "https://www.samsung.com/be_fr/smartphones/galaxy-z-fold8/"
       }
     ],
      "productLinkText": [
       {
-        "buynowText": "Acheter",
-        "learnLink": "Découvrez plus"
+        "buynowText": "Acheter maintenant",
+        "learnLink": "En savoir plus "
       }
     ]
   },
   "Galaxy Z Flip8": {
      "price": [
       {
-        "pricetext": "From XX.XX or  XX.XX ."
+        "pricetext": "À partir de 1.299,00"
       }
     ],
     "why": [
@@ -89,7 +89,7 @@
     ],
     "keyfeatures": [
       {
-        "title" : "Aperçu",
+        "title" : "Caractéristiques clés",
         "design": "Design : notre Flip le plus léger et le plus fin à ce jour, avec un poids de 180g et une épaisseur de 6.1 mm.",
         "battery": "Batterie : jusqu’à 31 heures de lecture vidéo ",
         "processor": "Processeur : puissant processeur Exynos 2600",
@@ -125,21 +125,21 @@
     ],
     "productLink": [
       {
-        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip8/buy/",
-        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip8/"
+        "buyLink": "https://www.samsung.com/be_fr/smartphones/galaxy-z-flip8/buy/",
+        "learnLink": "https://www.samsung.com/be_fr/smartphones/galaxy-z-flip8/"
       }
     ],
       "productLinkText": [
       {
-        "buynowText": "Acheter",
-        "learnLink": "Découvrez plus"
+        "buynowText": "Acheter maintenant",
+        "learnLink": "En savoir plus "
       }
     ]
   },
   "Galaxy Z Fold8 Ultra": {
        "price": [
       {
-       "pricetext": "From XX.XX or  XX.XX ."
+       "pricetext": "À partir de 2.199,00"
       }
     ],
     "why": [
@@ -157,38 +157,28 @@
     ],
     "keyfeatures": [
       {
-        "title" : "Aperçu",
-        "design": "Design - Expansive 8-inch main screen for maximum productivity",
-        "battery": "Battery - Up to XX hours of video playback",
-        "processor": "Performance - Powerful Snapdragon X Elite Gen X for Galaxy processor",
+        "title" : "Caractéristiques clés",
+        "design": "Design : grand écran principal de 8 inch pour une productivité maximale",
+        "battery": "Batterie : jusqu’à 27 heures de lecture vidéo",
+        "processor": "Performance : puissant processeur Snapdragon 8 Elite Gen 5 pour Galaxy",
         "durability": "",
-        "camera": "Camera - XXXMP wide camera and Xk video capability"
+        "camera": "Appareil photo : appareil photo grand-angle 200 MP et capacité vidéo 8 K"
       }
     ],
-    "colors": [
+     "colors": [
       {
         "hex": "#3c5b8a",
         "name": "Violet shadow",
         "sku": "SM-F966BDBBEUB",
-        "thumb": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/fold-blue-360x360.webp"
-      },
-      {
-        "hex": "#494a4d",
-        "name": "Jetblack",
-        "sku": "SM-F966BZKBEUB",
-        "thumb": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/fold-black-360x360.webp"
-      },
-      {
-        "hex": "#b0b7b9",
-        "name": "Silver Shadow",
-        "sku": "SM-F966BZSBEUB",
-        "thumb": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/fold-silver-360x360.webp"
-      },
-      {
-        "hex": "#c8dddd",
-        "name": "Mint",
-        "sku": "SM-F966BLGBEUB",
-        "thumb": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/fold-mint-360x360.webp"
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_1_MainImage.jpg",
+        "image1": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_2_Dimensions.jpg",
+        "image2": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_3_Colours.jpg",
+        "image3": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_4_FrontandBack.jpg",
+        "image4": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_5_Closed.jpg",
+        "image5": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_6_Open.jpg",
+        "image6": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_7_Camera.jpg",
+        "image7": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_8_SideView.jpg",
+        "image8": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_9_AllStates.jpg"
       }
     ],
     "storage": [
@@ -207,14 +197,14 @@
     ],
     "productLink": [
       {
-        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-fold8-ultra/buy/",
-        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-fold8-ultra/"
+        "buyLink": "https://www.samsung.com/be_fr/smartphones/galaxy-z-fold8-ultra/buy/",
+        "learnLink": "https://www.samsung.com/be_fr/smartphones/galaxy-z-fold8-ultra/"
       }
     ],
      "productLinkText": [
       {
-        "buynowText": "Acheter",
-        "learnLink": "Découvrez plus"
+        "buynowText": "Acheter maintenant",
+        "learnLink": "En savoir plus "
       }
     ]
   }

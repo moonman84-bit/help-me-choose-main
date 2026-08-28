@@ -20,7 +20,7 @@
     ],
     "keyfeatures": [
       {
-        "title" : "Key Features",
+        "title" : "Caractéristiques clés",
         "design": "Design : une forme pliable inédite avec écran principal de 7,6 pouces",
         "battery": "Batterie : jusqu’à 26 heures de lecture vidéo",
         "processor": "",
@@ -62,8 +62,8 @@
     ],
        "productLinkText": [
       {
-        "buynowText": "Buy Now",
-        "learnLink": "Learn More"
+        "buynowText": "Acheter maintenant",
+        "learnLink": "En savoir plus"
       }
     ]
   },
@@ -89,7 +89,7 @@
     ],
     "keyfeatures": [
       {
-        "title" : "Key Features",
+        "title" : "Caractéristiques clés",
         "design": "Design : notre Flip le plus léger et le plus fin à ce jour, avec 180 grammes et 6,1 millimètres.",
         "battery": "Batterie : jusqu’à 31 heures de lecture vidéo ",
         "processor": "Processeur: puissant Exynos 2600 ",
@@ -131,8 +131,8 @@
     ],
        "productLinkText": [
       {
-        "buynowText": "Buy Now",
-        "learnLink": "Learn More"
+        "buynowText": "Acheter maintenant",
+        "learnLink": "En savoir plus"
       }
     ]
   },
@@ -157,7 +157,7 @@
     ],
     "keyfeatures": [
       {
-        "title" : "Key Features",
+        "title" : "Caractéristiques clés",
         "design": "Design : grand écran principal de 8 pouces pour une productivité maximale",
         "battery": "Batterie: jusqu’à 27 heures de lecture vidéo",
         "processor": "Performances: puissant processeur Snapdragon® 8 Elite Gen 5 for Galaxy",
@@ -203,8 +203,8 @@
     ],
        "productLinkText": [
       {
-        "buynowText": "Buy Now",
-        "learnLink": "Learn More"
+        "buynowText": "Acheter maintenant",
+        "learnLink": "En savoir plus"
       }
     ]
   }

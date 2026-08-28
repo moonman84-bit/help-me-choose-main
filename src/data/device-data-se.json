@@ -20,7 +20,7 @@
     ],
     "keyfeatures": [
       {
-        "title" : "Key Features",
+        "title" : "Viktiga funktioner",
         "design": "Design: unik, ny vikbar form med 7.6-tums huvudskärm",
         "battery": "Batteri: Upp till 26 timmars videouppspelning",
         "processor": "",
@@ -56,14 +56,14 @@
     ],
     "productLink": [
       {
-        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7/buy/",
-        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7/"
+        "buyLink": "https://www.samsung.com/se/smartphones/galaxy-z-fold8/buy/",
+        "learnLink": "https://www.samsung.com/se/smartphones/galaxy-z-fold8/"
       }
     ],
       "productLinkText": [
       {
-        "buynowText": "Buy More",
-        "learnLink": "Learn More"
+        "buynowText": "Köp nu",
+        "learnLink": "Läs mer"
       }
     ]
   },
@@ -89,7 +89,7 @@
     ],
     "keyfeatures": [
       {
-        "title" : "Key Features",
+        "title" : "Viktiga funktioner",
         "design": "Design: vår lättaste och tunnaste Flip någonsin, med en vikt på 180 gram och en tjocklek på 6.1 millimeter.",
         "battery": "Batteri: upp till 31 timmars videouppspelning",
         "processor": "Processor: kraftfull Exynos 2600 processor",
@@ -125,14 +125,14 @@
     ],
     "productLink": [
       {
-        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7-fe/buy/",
-        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7-fe/"
+        "buyLink": "https://www.samsung.com/se/smartphones/galaxy-z-flip8/buy/",
+        "learnLink": "https://www.samsung.com/se/smartphones/galaxy-z-flip8/"
       }
     ],
       "productLinkText": [
       {
-        "buynowText": "Buy More",
-        "learnLink": "Learn More"
+        "buynowText": "Köp nu",
+        "learnLink": "Läs mer"
       }
     ]
   },
@@ -157,7 +157,7 @@
     ],
     "keyfeatures": [
       {
-        "title" : "Key Features",
+        "title" : "Viktiga funktioner",
         "design": "Design: Stor 8-inch huvudskärm för maximal produktivitet",
         "battery": "Batteri: Upp till 27 timmars videouppspelning",
         "processor": "Prestanda: kraftfull Snapdragon 8 Elite Gen 5 for Galaxy-processor",
@@ -197,14 +197,14 @@
     ],
     "productLink": [
       {
-        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-fold7/buy/",
-        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-fold7/"
+        "buyLink": "https://www.samsung.com/se/smartphones/galaxy-z-fold8-ultra/buy/",
+        "learnLink": "https://www.samsung.com/se/smartphones/galaxy-z-fold8-ultra/"
       }
     ],
       "productLinkText": [
       {
-        "buynowText": "Buy More",
-        "learnLink": "Learn More"
+        "buynowText": "Köp nu",
+        "learnLink": "Läs mer"
       }
     ]
   }

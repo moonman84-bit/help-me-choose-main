@@ -1,8 +1,8 @@
 {
-    "welcomeTitle": "Need help finding the right foldable?",
-    "welcomeText": "Answer a few questions to find your new foldable",
-    "startButtonText": "Find my foldable ",
-    "question1Title": "Comment utilises-tu ton téléphone au quotidien ?",
+    "welcomeTitle": "Besoin d’aide pour trouver le bon foldable ?",
+    "welcomeText": "Réponds à quelques questions pour découvrir ton nouveau foldable.",
+    "startButtonText": "Trouver mon foldable",
+    "question1Title": "Comment utilises-tu ton téléphone au quotidien?",
     "question1Choices": [
         {
             "option": "Travail, gaming et tâches à enchaîner",
@@ -153,8 +153,8 @@
             "points": ""
         }
     ],
-    "resultsbuttontext": "See my result",
+    "resultsbuttontext": "Voir mon résultat",
     "loadingTitle": "D’après tes réponses, nous pensons que tu vas adorer",
-    "bestmatch": "Your best match",
-    "nextquestiontext": "Next question"
+    "bestmatch": "Ton meilleur match",
+    "nextquestiontext": "Question suivante"
 }

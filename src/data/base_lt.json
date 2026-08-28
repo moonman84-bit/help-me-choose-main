@@ -1,7 +1,7 @@
 {
-    "welcomeTitle": "Need help finding the right foldable?",
-    "welcomeText": "Answer a few questions to find your new foldable",
-    "startButtonText": "Find my foldable ",
+    "welcomeTitle": "Reikia pagalbos ieškant tinkamo sulankstomo gaminio?",
+    "welcomeText": "Atsakykite į kelis klausimus, kad rastumėte savo naują sulankstomą gaminį",
+    "startButtonText": "Raskite mano sulankstomą gaminį",
     "question1Title": "Kaip dažniausiai kasdien naudojatės savo telefonu?",
     "question1Choices": [
         {
@@ -153,8 +153,8 @@
             "points": ""
         }
     ],
-    "resultsbuttontext": "See my result",
+    "resultsbuttontext": "Peržiūrėkite mano rezultatą",
     "loadingTitle": "Remdamiesi jūsų atsakymais manome, kad jums patiks",
-    "bestmatch": "Your best match",
-    "nextquestiontext": "Next question"
+    "bestmatch": "Jūsų geriausias atitikimas",
+    "nextquestiontext": "Kitas klausimas"
 }

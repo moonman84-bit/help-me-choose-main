@@ -1,7 +1,7 @@
 {
-    "welcomeTitle": "Need help finding the right foldable?",
-    "welcomeText": "Answer a few questions to find your new foldable",
-    "startButtonText": "Find my foldable ",
+    "welcomeTitle": "Χρειάζεστε βοήθεια για να βρείτε το κατάλληλο foldable;",
+    "welcomeText": "Απαντήστε σε μερικές ερωτήσεις για να βρείτε το νέο σας foldable",
+    "startButtonText": " Βρείτε το foldable που σας ταιριάζει",
     "question1Title": "Πώς χρησιμοποιείτε κυρίως το τηλέφωνό σας κάθε μέρα;",
     "question1Choices": [
         {
@@ -56,7 +56,7 @@
             "option": "Μια πανίσχυρη κάμερα Pro-Grade που τραβάει φωτογραφίες επαγγελματικού επιπέδου σε κάθε περίσταση",
             "id": "prograde",
             "value": "2",
-             "category": "Q8",
+            "category": "Q8",
             "points": "1"
         },
         {
@@ -153,8 +153,8 @@
             "points": ""
         }
     ],
-    "resultsbuttontext": "Snapdragon",
+    "resultsbuttontext": "Δείτε το αποτέλεσμα",
     "loadingTitle": "Με βάση τις απαντήσεις σας, πιστεύουμε ότι θα λατρέψετε",
- "bestmatch": "Your best match",
-    "nextquestiontext": "Next question"
-} 
+    "bestmatch": "Η κατάλληλη επιλογή για εσάς",
+    "nextquestiontext": "Επόμενη ερώτηση"
+}

@@ -2,7 +2,7 @@
   "Galaxy Z Fold8": {
     "price": [
       {
-        "pricetext": "From £1,049.00 or £23.55/mo."
+        "pricetext": "75.999 Ft/hó vagy egy összegben 759.990 Ft"
       }
     ],
     "why": [
@@ -20,7 +20,7 @@
     ],
     "keyfeatures": [
       {
-        "title" : "Key Features",
+        "title" : "Főbb jellemzők",
         "design": "Dizájn: egyedi, új, összehajtható forma 7,6 hüvelykes fő képernyővel",
         "battery": "Akkumulátor: Legfeljebb 26 óra videólejátszás",
         "processor": "",
@@ -33,25 +33,15 @@
         "hex": "#3c5b8a",
         "name": "Blue Shadow",
         "sku": "SM-F766BDBGEUB",
-        "thumb": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-blue-360x360.webp"
-          },
-      {
-        "hex": "#494a4d",
-        "name": "Jetblack",
-        "sku": "SM-F766BZKGEUB",
-        "thumb": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-black-360x360.webp"
-      },
-      {
-        "hex": "#ee6779",
-        "name": "Coralred",
-        "sku": "SM-F766BZRGEUB",
-        "thumb": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-coral-360x360.webp"
-      },
-      {
-        "hex": "#c8dddd",
-        "name": "Mint",
-        "sku": "SM-F766BLGGEUB",
-        "thumb": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flip-mint-360x360.webp"
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_1_MainImage.jpg",
+        "image1": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_2_Dimensions.jpg",
+        "image2": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_3_Colours.jpg",
+        "image3": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_4_FrontandBack.jpg",
+        "image4": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_5_ClosedFront.jpg",
+        "image5": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_6_ClosedBack.jpg",
+        "image6": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_7_Camera.jpg",
+        "image7": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_8_AllStates.jpg",
+        "image8": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/H8_9_AllStatesOverlap.jpg"
       }
     ],
     "storage": [
@@ -66,15 +56,21 @@
     ],
     "productLink": [
       {
-        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7/buy/",
-        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7/"
+        "buyLink": "https://www.samsung.com/hu/smartphones/galaxy-z-fold8/buy/",
+        "learnLink": "https://www.samsung.com/hu/smartphones/galaxy-z-fold8/"
+      }
+    ],
+     "productLinkText": [
+      {
+        "buynowText": "Vásárlás",
+        "learnLink": "Tudj meg többet"
       }
     ]
   },
   "Galaxy Z Flip8": {
      "price": [
       {
-        "pricetext": "From £849.00 or £19.07/mo."
+        "pricetext": "49.999 Ft/hó vagy egy összegben 499.990 Ft"
       }
     ],
     "why": [
@@ -93,7 +89,7 @@
     ],
     "keyfeatures": [
       {
-        "title" : "Key Features",
+        "title" : "Főbb jellemzők",
         "design": "Dizájn: a valaha volt legkönnyebb és legvékonyabb Flip készülékünk, mindössze 180 grammos és 6,1 milliméter vékony",
         "battery": "Akkumulátor: legfeljebb 31 óra videólejátszás ",
         "processor": "Processzor: Erőteljes Exynos 2600 processzor ",
@@ -101,18 +97,20 @@
         "camera": ""
       }
     ],
-    "colors": [
+   "colors": [
       {
         "hex": "#212721",
         "name": "Black",
         "sku": "SM-F761BZKGEUB",
-        "thumb": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flipr-black-360x360.webp"
-      },
-      {
-        "hex": "#f5f7f6",
-        "name": "White",
-        "sku": "SM-F761BZWGEUB",
-        "thumb": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/flipr-white-360x360.webp"
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_1_MainImage.jpg",
+        "image1": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_2_Dimensions.jpg",
+        "image2": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_3_Colours.jpg",
+        "image3": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_4_Open.jpg",
+        "image4": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_5_OpenHalf.jpg",
+        "image5": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_6_OpenandClosed.jpg",
+        "image6": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_7_AllStates.jpg",
+        "image7": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_8_Camera.jpg",
+        "image8": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/B8_9_AllStates2.jpg"
       }
     ],
     "storage": [
@@ -127,15 +125,22 @@
     ],
     "productLink": [
       {
-        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7-fe/buy/",
-        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-flip7-fe/"
+        "buyLink": "https://www.samsung.com/hu/smartphones/galaxy-z-flip8/buy/",
+        "learnLink": "https://www.samsung.com/hu/smartphones/galaxy-z-flip8/"
+      }
+    ],
+     "productLinkText": [
+      {
+        "buynowText": "Vásárlás",
+        "learnLink": "Tudj meg többet"
       }
     ]
+    
   },
   "Galaxy Z Fold8 Ultra": {
        "price": [
       {
-        "pricetext": "From £1,799.00 or £40.40/mo."
+        "pricetext": "82.999 Ft/hó vagy egy összegben 829.989 Ft"
       }
     ],
     "why": [
@@ -153,7 +158,7 @@
     ],
     "keyfeatures": [
       {
-        "title" : "Key Features",
+        "title" : "Főbb jellemzők",
         "design": "Dizájn: Nagy méretű, 8 hüvelykes főképernyő a maximális produktivitás érdekében",
         "battery": "Akkumulátor: Legfeljebb 27 óra videólejátszás",
         "processor": "Teljesítmény: Erőteljes Galaxyra optimalizált Snapdragon 8 Elite Gen 5 processzor",
@@ -166,25 +171,15 @@
         "hex": "#3c5b8a",
         "name": "Violet shadow",
         "sku": "SM-F966BDBBEUB",
-        "thumb": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/fold-blue-360x360.webp"
-      },
-      {
-        "hex": "#494a4d",
-        "name": "Jetblack",
-        "sku": "SM-F966BZKBEUB",
-        "thumb": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/fold-black-360x360.webp"
-      },
-      {
-        "hex": "#b0b7b9",
-        "name": "Silver Shadow",
-        "sku": "SM-F966BZSBEUB",
-        "thumb": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/fold-silver-360x360.webp"
-      },
-      {
-        "hex": "#c8dddd",
-        "name": "Mint",
-        "sku": "SM-F966BLGBEUB",
-        "thumb": "https://images.samsung.com/is/image/samsung/assets/uk/f2507/local/compare/fold-mint-360x360.webp"
+        "thumb": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_1_MainImage.jpg",
+        "image1": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_2_Dimensions.jpg",
+        "image2": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_3_Colours.jpg",
+        "image3": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_4_FrontandBack.jpg",
+        "image4": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_5_Closed.jpg",
+        "image5": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_6_Open.jpg",
+        "image6": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_7_Camera.jpg",
+        "image7": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_8_SideView.jpg",
+        "image8": "https://images.samsung.com/is/image/samsung/assets/ie/f2607/buying-guides/help-me-choose/Q8_9_AllStates.jpg"
       }
     ],
     "storage": [
@@ -203,8 +198,14 @@
     ],
     "productLink": [
       {
-        "buyLink": "https://www.samsung.com/uk/smartphones/galaxy-z-fold7/buy/",
-        "learnLink": "https://www.samsung.com/uk/smartphones/galaxy-z-fold7/"
+        "buyLink": "https://www.samsung.com/hu/smartphones/galaxy-z-fold8-ultra/buy/",
+        "learnLink": "https://www.samsung.com/hu/smartphones/galaxy-z-fold8-ultra/"
+      }
+    ],
+     "productLinkText": [
+      {
+        "buynowText": "Vásárlás",
+        "learnLink": "Tudj meg többet"
       }
     ]
   }
